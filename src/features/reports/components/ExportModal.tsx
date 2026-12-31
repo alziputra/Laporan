@@ -51,7 +51,7 @@ interface ExportModalProps {
 const CATEGORY_CONFIG: { name: string; label: string; icon: any; color: string }[] = [
   { name: 'Semua', label: 'Semua Kategori', icon: Layers, color: 'text-slate-600 bg-slate-100' },
   { name: 'Hardware Kanwil', label: 'Hardware Kanwil', icon: Cpu, color: 'text-blue-600 bg-blue-50' },
-  { name: 'Software Kanwil', label: 'Software Kanwil', icon: Laptop, color: 'text-emerald-600 bg-emerald-50' },
+  { name: 'Software Kanwil', label: 'Software Kanwil', icon: Laptop, color: 'text-sky-600 bg-sky-50' },
   { name: 'Network/Jaringan', label: 'Network / Jaringan', icon: Globe, color: 'text-purple-600 bg-purple-50' },
   { name: 'Video Confference & Meeting', label: 'Video Conference & Meeting', icon: Video, color: 'text-amber-600 bg-amber-50' },
   { name: 'Malware', label: 'Malware & Security', icon: Bug, color: 'text-red-600 bg-red-50' },
@@ -353,14 +353,14 @@ export const ExportModal: React.FC<ExportModalProps> = ({
         onClick={(e) => e.stopPropagation()}
       >
         {/* Modal Header */}
-        <div className="bg-gradient-to-r from-pegadaian-800 via-pegadaian-700 to-pegadaian-800 px-5 sm:px-6 py-4 text-white flex items-center justify-between shrink-0 relative z-10">
+        <div className="bg-gradient-to-r from-brand-800 via-brand-700 to-brand-800 px-5 sm:px-6 py-4 text-white flex items-center justify-between shrink-0 relative z-10">
           <div className="flex items-center gap-3">
             <div className="p-2 bg-white/10 rounded-xl border border-white/20 shrink-0">
-              <FileSpreadsheet className="w-5 h-5 text-emerald-300" />
+              <FileSpreadsheet className="w-5 h-5 text-sky-300" />
             </div>
             <div>
               <h3 className="font-extrabold text-base sm:text-lg leading-tight">Export Laporan Excel</h3>
-              <p className="text-xs text-emerald-200">Filter berdasarkan kantor wilayah, pengguna, siklus & kategori</p>
+              <p className="text-xs text-sky-200">Filter berdasarkan kantor wilayah, pengguna, siklus & kategori</p>
             </div>
           </div>
           <button
@@ -384,7 +384,7 @@ export const ExportModal: React.FC<ExportModalProps> = ({
             <div className="relative" ref={kanwilDropdownRef}>
               <div className="flex items-center justify-between mb-1.5">
                 <label className="flex items-center gap-1.5 text-xs font-extrabold text-slate-700">
-                  <Building className="w-3.5 h-3.5 text-pegadaian-600" />
+                  <Building className="w-3.5 h-3.5 text-brand-600" />
                   <span>Kantor Wilayah (Kanwil):</span>
                 </label>
                 {selectedKanwil !== 'Semua' && (
@@ -405,11 +405,11 @@ export const ExportModal: React.FC<ExportModalProps> = ({
                   setIsUserDropdownOpen(false);
                   setIsCategoryDropdownOpen(false);
                 }}
-                className="w-full flex items-center justify-between px-3.5 py-2.5 bg-slate-50 hover:bg-slate-100/80 border border-slate-200 rounded-2xl text-xs font-bold text-slate-800 transition-all focus:outline-none focus:ring-2 focus:ring-pegadaian-500 cursor-pointer text-left shadow-2xs"
+                className="w-full flex items-center justify-between px-3.5 py-2.5 bg-slate-50 hover:bg-slate-100/80 border border-slate-200 rounded-2xl text-xs font-bold text-slate-800 transition-all focus:outline-none focus:ring-2 focus:ring-brand-500 cursor-pointer text-left shadow-2xs"
               >
                 <div className="flex items-center gap-2.5 min-w-0">
-                  <div className="w-6 h-6 rounded-lg bg-emerald-100 text-emerald-800 flex items-center justify-center font-black text-[10px] shrink-0">
-                    <Building className="w-3.5 h-3.5 text-pegadaian-700" />
+                  <div className="w-6 h-6 rounded-lg bg-sky-100 text-sky-800 flex items-center justify-center font-black text-[10px] shrink-0">
+                    <Building className="w-3.5 h-3.5 text-brand-700" />
                   </div>
                   <span className="truncate">
                     {selectedKanwil === 'Semua' ? 'Semua Kantor Wilayah (Nasional)' : selectedKanwil}
@@ -417,13 +417,13 @@ export const ExportModal: React.FC<ExportModalProps> = ({
                 </div>
                 <div className="flex items-center gap-2 shrink-0">
                   {selectedKanwil !== 'Semua' && (
-                    <span className="text-[10px] bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded-lg font-extrabold">
+                    <span className="text-[10px] bg-sky-100 text-sky-800 px-2 py-0.5 rounded-lg font-extrabold">
                       {filteredData.length} lap
                     </span>
                   )}
                   <ChevronDown
                     className={`w-4 h-4 text-slate-400 transition-transform duration-200 shrink-0 ${
-                      isKanwilDropdownOpen ? 'rotate-180 text-emerald-600' : ''
+                      isKanwilDropdownOpen ? 'rotate-180 text-sky-600' : ''
                     }`}
                   />
                 </div>
@@ -442,16 +442,16 @@ export const ExportModal: React.FC<ExportModalProps> = ({
                           setSelectedKanwil(item.name);
                           setIsKanwilDropdownOpen(false);
                         }}
-                        className={`w-full px-3.5 py-2 text-left text-xs flex items-center justify-between hover:bg-emerald-50 transition-colors cursor-pointer ${
+                        className={`w-full px-3.5 py-2 text-left text-xs flex items-center justify-between hover:bg-sky-50 transition-colors cursor-pointer ${
                           isSelected
-                            ? 'bg-emerald-50/70 font-extrabold text-emerald-900'
+                            ? 'bg-sky-50/70 font-extrabold text-sky-900'
                             : 'font-semibold text-slate-700'
                         }`}
                       >
                         <div className="flex items-center gap-2 min-w-0">
                           <span
                             className={`w-5 h-5 rounded-md flex items-center justify-center text-[10px] font-black shrink-0 ${
-                              isSelected ? 'bg-emerald-600 text-white' : 'bg-slate-100 text-slate-600'
+                              isSelected ? 'bg-sky-600 text-white' : 'bg-slate-100 text-slate-600'
                             }`}
                           >
                             {item.name === 'Semua' ? '*' : item.name.replace(/Kanwil\s+/i, '').charAt(0)}
@@ -464,7 +464,7 @@ export const ExportModal: React.FC<ExportModalProps> = ({
                           <span className="text-[10px] bg-slate-100 text-slate-600 px-1.5 py-0.5 rounded font-mono font-medium">
                             {item.count} lap
                           </span>
-                          {isSelected && <Check className="w-4 h-4 text-emerald-600 shrink-0" />}
+                          {isSelected && <Check className="w-4 h-4 text-sky-600 shrink-0" />}
                         </div>
                       </button>
                     );
@@ -479,11 +479,11 @@ export const ExportModal: React.FC<ExportModalProps> = ({
             <div className="relative" ref={userDropdownRef}>
               <div className="flex items-center justify-between mb-1.5">
                 <label className="flex items-center gap-1.5 text-xs font-extrabold text-slate-700">
-                  <User className="w-3.5 h-3.5 text-pegadaian-600" />
+                  <User className="w-3.5 h-3.5 text-brand-600" />
                   <span>Petugas IT Support (PIC):</span>
                 </label>
                 {selectedKanwil !== 'Semua' && (
-                  <span className="text-[10px] text-emerald-700 font-semibold bg-emerald-50 px-2 py-0.5 rounded-md border border-emerald-200">
+                  <span className="text-[10px] text-sky-700 font-semibold bg-sky-50 px-2 py-0.5 rounded-md border border-sky-200">
                     Filter: {selectedKanwil.split(' - ')[0]}
                   </span>
                 )}
@@ -496,10 +496,10 @@ export const ExportModal: React.FC<ExportModalProps> = ({
                   setIsKanwilDropdownOpen(false);
                   setIsCategoryDropdownOpen(false);
                 }}
-                className="w-full flex items-center justify-between px-3.5 py-2.5 bg-slate-50 hover:bg-slate-100/80 border border-slate-200 rounded-2xl text-xs font-bold text-slate-800 transition-all focus:outline-none focus:ring-2 focus:ring-pegadaian-500 cursor-pointer text-left shadow-2xs"
+                className="w-full flex items-center justify-between px-3.5 py-2.5 bg-slate-50 hover:bg-slate-100/80 border border-slate-200 rounded-2xl text-xs font-bold text-slate-800 transition-all focus:outline-none focus:ring-2 focus:ring-brand-500 cursor-pointer text-left shadow-2xs"
               >
                 <div className="flex items-center gap-2.5 min-w-0">
-                  <div className="w-6 h-6 rounded-lg bg-emerald-100 text-emerald-800 flex items-center justify-center font-black text-[10px] shrink-0">
+                  <div className="w-6 h-6 rounded-lg bg-sky-100 text-sky-800 flex items-center justify-center font-black text-[10px] shrink-0">
                     {selectedUser === 'Semua' ? 'ALL' : selectedUser.charAt(0).toUpperCase()}
                   </div>
                   <span className="truncate">
@@ -512,7 +512,7 @@ export const ExportModal: React.FC<ExportModalProps> = ({
                 </div>
                 <ChevronDown
                   className={`w-4 h-4 text-slate-400 transition-transform duration-200 shrink-0 ${
-                    isUserDropdownOpen ? 'rotate-180 text-emerald-600' : ''
+                    isUserDropdownOpen ? 'rotate-180 text-sky-600' : ''
                   }`}
                 />
               </button>
@@ -527,9 +527,9 @@ export const ExportModal: React.FC<ExportModalProps> = ({
                       setSelectedUser('Semua');
                       setIsUserDropdownOpen(false);
                     }}
-                    className={`w-full px-3.5 py-2 text-left text-xs flex items-center justify-between hover:bg-emerald-50 transition-colors cursor-pointer ${
+                    className={`w-full px-3.5 py-2 text-left text-xs flex items-center justify-between hover:bg-sky-50 transition-colors cursor-pointer ${
                       selectedUser === 'Semua'
-                        ? 'bg-emerald-50/70 font-extrabold text-emerald-900'
+                        ? 'bg-sky-50/70 font-extrabold text-sky-900'
                         : 'font-semibold text-slate-700'
                     }`}
                   >
@@ -543,7 +543,7 @@ export const ExportModal: React.FC<ExportModalProps> = ({
                           : 'Semua Petugas IT Support'}
                       </span>
                     </div>
-                    {selectedUser === 'Semua' && <Check className="w-4 h-4 text-emerald-600 shrink-0" />}
+                    {selectedUser === 'Semua' && <Check className="w-4 h-4 text-sky-600 shrink-0" />}
                   </button>
 
                   {/* Specific Users List */}
@@ -562,14 +562,14 @@ export const ExportModal: React.FC<ExportModalProps> = ({
                             setSelectedUser(u.name);
                             setIsUserDropdownOpen(false);
                           }}
-                          className={`w-full px-3.5 py-2 text-left text-xs flex items-center justify-between hover:bg-emerald-50 transition-colors cursor-pointer ${
+                          className={`w-full px-3.5 py-2 text-left text-xs flex items-center justify-between hover:bg-sky-50 transition-colors cursor-pointer ${
                             isSelected
-                              ? 'bg-emerald-50/70 font-extrabold text-emerald-900'
+                              ? 'bg-sky-50/70 font-extrabold text-sky-900'
                               : 'font-semibold text-slate-700'
                           }`}
                         >
                           <div className="flex items-center gap-2 min-w-0">
-                            <span className="w-5 h-5 rounded-md bg-emerald-100 text-emerald-800 flex items-center justify-center text-[10px] font-bold shrink-0">
+                            <span className="w-5 h-5 rounded-md bg-sky-100 text-sky-800 flex items-center justify-center text-[10px] font-bold shrink-0">
                               {(u.name || 'U').charAt(0).toUpperCase()}
                             </span>
                             <div className="min-w-0">
@@ -581,7 +581,7 @@ export const ExportModal: React.FC<ExportModalProps> = ({
                             <span className="text-[10px] bg-slate-100 text-slate-600 px-1.5 py-0.5 rounded font-mono">
                               {u.count} lap
                             </span>
-                            {isSelected && <Check className="w-4 h-4 text-emerald-600" />}
+                            {isSelected && <Check className="w-4 h-4 text-sky-600" />}
                           </div>
                         </button>
                       );
@@ -592,10 +592,10 @@ export const ExportModal: React.FC<ExportModalProps> = ({
             </div>
           )}
 
-          {/* 3. Pilihan Cepat Siklus Pegadaian (Cut-off Laporan) */}
+          {/* 3. Pilihan Cepat Siklus Cut-off Laporan */}
           <div>
             <label className="flex items-center gap-1.5 text-xs font-extrabold text-slate-700 mb-1.5">
-              <Sparkles className="w-3.5 h-3.5 text-emerald-600" />
+              <Sparkles className="w-3.5 h-3.5 text-sky-600" />
               <span>Pilihan Cepat Rentang Tanggal:</span>
             </label>
             <div className="grid grid-cols-2 gap-2">
@@ -604,8 +604,8 @@ export const ExportModal: React.FC<ExportModalProps> = ({
                 onClick={() => handlePreset('cycle13')}
                 className={`py-2 px-2 rounded-xl text-xs font-black transition-all border text-center active:scale-95 cursor-pointer ${
                   activePreset === 'cycle13'
-                    ? 'bg-pegadaian-700 text-white border-pegadaian-700 shadow-xs ring-2 ring-emerald-400/40'
-                    : 'bg-emerald-50/60 hover:bg-emerald-100/70 text-emerald-900 border-emerald-300/80'
+                    ? 'bg-brand-700 text-white border-brand-700 shadow-xs ring-2 ring-sky-400/40'
+                    : 'bg-sky-50/60 hover:bg-sky-100/70 text-sky-900 border-sky-300/80'
                 }`}
               >
                 13 Lalu - 12 Ini
@@ -617,8 +617,8 @@ export const ExportModal: React.FC<ExportModalProps> = ({
                 onClick={() => handlePreset('cycle13_next')}
                 className={`py-2 px-2 rounded-xl text-xs font-black transition-all border text-center active:scale-95 cursor-pointer ${
                   activePreset === 'cycle13_next'
-                    ? 'bg-pegadaian-700 text-white border-pegadaian-700 shadow-xs ring-2 ring-emerald-400/40'
-                    : 'bg-emerald-50/60 hover:bg-emerald-100/70 text-emerald-900 border-emerald-300/80'
+                    ? 'bg-brand-700 text-white border-brand-700 shadow-xs ring-2 ring-sky-400/40'
+                    : 'bg-sky-50/60 hover:bg-sky-100/70 text-sky-900 border-sky-300/80'
                 }`}
               >
                 13 Ini - 12 Depan
@@ -690,7 +690,7 @@ export const ExportModal: React.FC<ExportModalProps> = ({
           <div className="grid grid-cols-2 gap-2.5 bg-slate-50 p-3.5 rounded-2xl border border-slate-200/80">
             <div>
               <label className="flex items-center gap-1 text-[11px] font-extrabold text-slate-700 mb-1">
-                <Calendar className="w-3 h-3 text-pegadaian-600" />
+                <Calendar className="w-3 h-3 text-brand-600" />
                 <span>Tanggal Mulai</span>
               </label>
               <input
@@ -700,13 +700,13 @@ export const ExportModal: React.FC<ExportModalProps> = ({
                   setStartDate(e.target.value);
                   setActivePreset('custom');
                 }}
-                className="w-full px-2.5 py-2 bg-white rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-pegadaian-500 text-xs font-bold text-slate-800 cursor-pointer"
+                className="w-full px-2.5 py-2 bg-white rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-brand-500 text-xs font-bold text-slate-800 cursor-pointer"
               />
             </div>
 
             <div>
               <label className="flex items-center gap-1 text-[11px] font-extrabold text-slate-700 mb-1">
-                <Calendar className="w-3 h-3 text-pegadaian-600" />
+                <Calendar className="w-3 h-3 text-brand-600" />
                 <span>Tanggal Selesai</span>
               </label>
               <input
@@ -716,7 +716,7 @@ export const ExportModal: React.FC<ExportModalProps> = ({
                   setEndDate(e.target.value);
                   setActivePreset('custom');
                 }}
-                className="w-full px-2.5 py-2 bg-white rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-pegadaian-500 text-xs font-bold text-slate-800 cursor-pointer"
+                className="w-full px-2.5 py-2 bg-white rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-brand-500 text-xs font-bold text-slate-800 cursor-pointer"
               />
             </div>
           </div>
@@ -724,7 +724,7 @@ export const ExportModal: React.FC<ExportModalProps> = ({
           {/* 5. Filter Kategori Pekerjaan (Custom Dropdown) */}
           <div className="relative" ref={categoryDropdownRef}>
             <label className="flex items-center gap-1.5 text-xs font-extrabold text-slate-700 mb-1.5">
-              <Layers className="w-3.5 h-3.5 text-pegadaian-600" />
+              <Layers className="w-3.5 h-3.5 text-brand-600" />
               <span>Kategori Pekerjaan:</span>
             </label>
 
@@ -735,7 +735,7 @@ export const ExportModal: React.FC<ExportModalProps> = ({
                 setIsKanwilDropdownOpen(false);
                 setIsUserDropdownOpen(false);
               }}
-              className="w-full flex items-center justify-between px-3.5 py-2.5 bg-slate-50 hover:bg-slate-100/80 border border-slate-200 rounded-2xl text-xs font-bold text-slate-800 transition-all focus:outline-none focus:ring-2 focus:ring-pegadaian-500 cursor-pointer shadow-2xs"
+              className="w-full flex items-center justify-between px-3.5 py-2.5 bg-slate-50 hover:bg-slate-100/80 border border-slate-200 rounded-2xl text-xs font-bold text-slate-800 transition-all focus:outline-none focus:ring-2 focus:ring-brand-500 cursor-pointer shadow-2xs"
             >
               <div className="flex items-center gap-2.5 min-w-0">
                 <div className={`p-1 rounded-lg ${selectedCategoryObj.color} shrink-0`}>
@@ -745,7 +745,7 @@ export const ExportModal: React.FC<ExportModalProps> = ({
               </div>
               <ChevronDown
                 className={`w-4 h-4 text-slate-400 transition-transform duration-200 shrink-0 ${
-                  isCategoryDropdownOpen ? 'rotate-180 text-emerald-600' : ''
+                  isCategoryDropdownOpen ? 'rotate-180 text-sky-600' : ''
                 }`}
               />
             </button>
@@ -764,8 +764,8 @@ export const ExportModal: React.FC<ExportModalProps> = ({
                         setSelectedCategory(cat.name);
                         setIsCategoryDropdownOpen(false);
                       }}
-                      className={`w-full px-3.5 py-2 text-left text-xs flex items-center justify-between hover:bg-emerald-50 transition-colors cursor-pointer ${
-                        isSelected ? 'bg-emerald-50/70 font-extrabold text-emerald-900' : 'font-semibold text-slate-700'
+                      className={`w-full px-3.5 py-2 text-left text-xs flex items-center justify-between hover:bg-sky-50 transition-colors cursor-pointer ${
+                        isSelected ? 'bg-sky-50/70 font-extrabold text-sky-900' : 'font-semibold text-slate-700'
                       }`}
                     >
                       <div className="flex items-center gap-2.5 min-w-0">
@@ -774,7 +774,7 @@ export const ExportModal: React.FC<ExportModalProps> = ({
                         </div>
                         <span className="truncate">{cat.label}</span>
                       </div>
-                      {isSelected && <Check className="w-4 h-4 text-emerald-600 shrink-0" />}
+                      {isSelected && <Check className="w-4 h-4 text-sky-600 shrink-0" />}
                     </button>
                   );
                 })}
@@ -785,7 +785,7 @@ export const ExportModal: React.FC<ExportModalProps> = ({
           {/* 6. Pilihan Urutan Data (Sort by Name & Time) */}
           <div>
             <label className="flex items-center gap-1.5 text-xs font-extrabold text-slate-700 mb-1.5">
-              <ArrowDownAZ className="w-3.5 h-3.5 text-pegadaian-600" />
+              <ArrowDownAZ className="w-3.5 h-3.5 text-brand-600" />
               <span>Urutan Rekap Laporan:</span>
             </label>
             <div className="grid grid-cols-2 gap-2">
@@ -794,12 +794,12 @@ export const ExportModal: React.FC<ExportModalProps> = ({
                 onClick={() => setSortOrder('name_and_time')}
                 className={`py-2 px-2.5 rounded-xl text-xs font-bold transition-all border flex items-center justify-start gap-2 cursor-pointer active:scale-95 ${
                   sortOrder === 'name_and_time'
-                    ? 'bg-pegadaian-50 border-pegadaian-600 text-pegadaian-800 shadow-2xs ring-1 ring-pegadaian-600'
+                    ? 'bg-brand-50 border-brand-600 text-brand-800 shadow-2xs ring-1 ring-brand-600'
                     : 'bg-white border-slate-200 text-slate-600 hover:bg-slate-50'
                 }`}
               >
-                <div className="w-6 h-6 rounded-lg bg-emerald-100 text-emerald-800 flex items-center justify-center shrink-0">
-                  <ArrowDownAZ className="w-3.5 h-3.5 text-emerald-700" />
+                <div className="w-6 h-6 rounded-lg bg-sky-100 text-sky-800 flex items-center justify-center shrink-0">
+                  <ArrowDownAZ className="w-3.5 h-3.5 text-sky-700" />
                 </div>
                 <div className="text-left min-w-0">
                   <p className="font-black text-[11px] leading-tight truncate">Nama PIC & Waktu</p>
@@ -812,7 +812,7 @@ export const ExportModal: React.FC<ExportModalProps> = ({
                 onClick={() => setSortOrder('time_only')}
                 className={`py-2 px-2.5 rounded-xl text-xs font-bold transition-all border flex items-center justify-start gap-2 cursor-pointer active:scale-95 ${
                   sortOrder === 'time_only'
-                    ? 'bg-pegadaian-50 border-pegadaian-600 text-pegadaian-800 shadow-2xs ring-1 ring-pegadaian-600'
+                    ? 'bg-brand-50 border-brand-600 text-brand-800 shadow-2xs ring-1 ring-brand-600'
                     : 'bg-white border-slate-200 text-slate-600 hover:bg-slate-50'
                 }`}
               >
@@ -831,13 +831,13 @@ export const ExportModal: React.FC<ExportModalProps> = ({
           <div
             className={`p-3.5 rounded-2xl border flex items-center justify-between text-xs ${
               filteredData.length > 0
-                ? 'bg-emerald-50/90 text-emerald-900 border-emerald-200'
+                ? 'bg-sky-50/90 text-sky-900 border-sky-200'
                 : 'bg-amber-50/90 text-amber-900 border-amber-200'
             }`}
           >
             <div className="flex items-center gap-2 min-w-0">
               {filteredData.length > 0 ? (
-                <CheckCircle className="w-4 h-4 text-emerald-600 shrink-0" />
+                <CheckCircle className="w-4 h-4 text-sky-600 shrink-0" />
               ) : (
                 <AlertCircle className="w-4 h-4 text-amber-600 shrink-0" />
               )}
@@ -848,7 +848,7 @@ export const ExportModal: React.FC<ExportModalProps> = ({
                     : 'Tidak ada data laporan pada kriteria ini'}
                 </span>
                 {selectedKanwil !== 'Semua' && (
-                  <span className="text-[10px] text-emerald-700 font-medium truncate block">
+                  <span className="text-[10px] text-sky-700 font-medium truncate block">
                     Wilayah: <strong>{selectedKanwil}</strong>
                   </span>
                 )}
@@ -864,7 +864,7 @@ export const ExportModal: React.FC<ExportModalProps> = ({
             <button
               onClick={handleExcelExport}
               disabled={filteredData.length === 0 || isBatchExporting}
-              className="w-full flex items-center justify-center gap-2 bg-gradient-to-r from-pegadaian-600 to-emerald-600 hover:from-pegadaian-700 hover:to-emerald-700 text-white font-black py-3 px-4 rounded-2xl transition-all shadow-md active:scale-95 disabled:opacity-50 disabled:cursor-not-allowed text-xs sm:text-sm cursor-pointer"
+              className="w-full flex items-center justify-center gap-2 bg-gradient-to-r from-brand-600 to-sky-600 hover:from-brand-700 hover:to-sky-700 text-white font-black py-3 px-4 rounded-2xl transition-all shadow-md active:scale-95 disabled:opacity-50 disabled:cursor-not-allowed text-xs sm:text-sm cursor-pointer"
             >
               <Download className="w-4 h-4 text-white" />
               <span>
@@ -884,12 +884,12 @@ export const ExportModal: React.FC<ExportModalProps> = ({
               >
                 {isBatchExporting ? (
                   <>
-                    <Loader2 className="w-3.5 h-3.5 animate-spin text-pegadaian-600" />
+                    <Loader2 className="w-3.5 h-3.5 animate-spin text-brand-600" />
                     <span>{batchProgressText || 'Sedang mengekspor per Kanwil...'}</span>
                   </>
                 ) : (
                   <>
-                    <Layers className="w-3.5 h-3.5 text-pegadaian-600" />
+                    <Layers className="w-3.5 h-3.5 text-brand-600" />
                     <span>Export Tiap Kanwil Sekaligus (File Terpisah)</span>
                   </>
                 )}

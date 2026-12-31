@@ -259,22 +259,22 @@ export const ReportFormModal: React.FC<ReportFormModalProps> = ({
           onClick={(e) => e.stopPropagation()}
         >
           {/* Header with gradient */}
-          <div className="bg-gradient-to-r from-pegadaian-800 via-pegadaian-700 to-pegadaian-800 text-white px-5 sm:px-6 py-3.5 sm:py-4 flex items-center justify-between shrink-0">
+          <div className="bg-gradient-to-r from-brand-800 via-brand-700 to-brand-800 text-white px-5 sm:px-6 py-3.5 sm:py-4 flex items-center justify-between shrink-0">
             <div className="flex items-center gap-3">
               <div className="p-2 bg-white/10 rounded-xl border border-white/20">
-                <FileText className="w-5 h-5 text-emerald-300" />
+                <FileText className="w-5 h-5 text-sky-300" />
               </div>
               <div>
                 <h2 className="text-sm sm:text-lg font-extrabold tracking-tight">
                   {initialData ? 'Edit Laporan Pekerjaan' : 'Buat Laporan Pekerjaan'}
                 </h2>
                 <div className="flex items-center gap-2 mt-0.5">
-                  <p className="text-[11px] sm:text-xs text-emerald-200 font-medium">
+                  <p className="text-[11px] sm:text-xs text-sky-200 font-medium">
                     {formData.category}
                   </p>
                   {detectedIssues.length > 0 && (
                     <>
-                      <span className="text-emerald-400/60 text-[10px]">•</span>
+                      <span className="text-sky-400/60 text-[10px]">•</span>
                       <button
                         type="button"
                         onClick={(e) => {
@@ -295,7 +295,7 @@ export const ReportFormModal: React.FC<ReportFormModalProps> = ({
 
             <button
               onClick={onClose}
-              className="p-1.5 rounded-full hover:bg-white/20 text-emerald-100 hover:text-white transition-colors cursor-pointer"
+              className="p-1.5 rounded-full hover:bg-white/20 text-sky-100 hover:text-white transition-colors cursor-pointer"
               type="button"
               title="Tutup"
             >
@@ -305,13 +305,13 @@ export const ReportFormModal: React.FC<ReportFormModalProps> = ({
 
           {/* Applied Feedback Alert */}
           {appliedFeedback && (
-            <div className="bg-emerald-50 border-b border-emerald-200 px-4 py-2.5 flex items-center justify-between text-xs text-emerald-900 font-medium animate-in fade-in slide-in-from-top-1 duration-200">
+            <div className="bg-sky-50 border-b border-sky-200 px-4 py-2.5 flex items-center justify-between text-xs text-sky-900 font-medium animate-in fade-in slide-in-from-top-1 duration-200">
               <div className="flex items-center gap-2">
-                <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
+                <CheckCircle2 className="w-4 h-4 text-sky-600 shrink-0" />
                 <span>
                   Kendala diterapkan: <strong>&ldquo;{appliedFeedback.title}&rdquo;</strong>
                   {appliedFeedback.category && (
-                    <span className="ml-1.5 inline-block bg-emerald-100 text-emerald-800 font-bold px-1.5 py-0.2 rounded text-[10px] border border-emerald-300/60">
+                    <span className="ml-1.5 inline-block bg-sky-100 text-sky-800 font-bold px-1.5 py-0.2 rounded text-[10px] border border-sky-300/60">
                       Kategori: {appliedFeedback.category}
                     </span>
                   )}
@@ -325,7 +325,7 @@ export const ReportFormModal: React.FC<ReportFormModalProps> = ({
               <button
                 type="button"
                 onClick={() => setAppliedFeedback(null)}
-                className="text-emerald-600 hover:text-emerald-800 p-0.5 cursor-pointer"
+                className="text-sky-600 hover:text-sky-800 p-0.5 cursor-pointer"
               >
                 <X className="w-3.5 h-3.5" />
               </button>
@@ -348,9 +348,9 @@ export const ReportFormModal: React.FC<ReportFormModalProps> = ({
                       setCategoryFilter(formData.category);
                       setIsHistoryModalOpen(true);
                     }}
-                    className="flex items-center gap-1.5 text-[11px] text-emerald-800 hover:text-emerald-900 font-extrabold bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 px-2.5 py-1 rounded-lg transition-all shadow-2xs cursor-pointer active:scale-95"
+                    className="flex items-center gap-1.5 text-[11px] text-sky-800 hover:text-sky-900 font-extrabold bg-sky-50 hover:bg-sky-100 border border-sky-200 px-2.5 py-1 rounded-lg transition-all shadow-2xs cursor-pointer active:scale-95"
                   >
-                    <TrendingUp className="w-3.5 h-3.5 text-emerald-600" />
+                    <TrendingUp className="w-3.5 h-3.5 text-sky-600" />
                     <span>Analisis Riwayat ({detectedIssues.length} Pola)</span>
                   </button>
                 )}
@@ -360,15 +360,15 @@ export const ReportFormModal: React.FC<ReportFormModalProps> = ({
               <button
                 type="button"
                 onClick={() => setIsCategoryDropdownOpen(!isCategoryDropdownOpen)}
-                className="w-full px-3.5 py-2.5 bg-slate-50 hover:bg-slate-100/80 border border-slate-200 focus:border-pegadaian-500 rounded-xl text-xs sm:text-sm font-bold text-slate-800 flex items-center justify-between transition-all shadow-2xs text-left cursor-pointer"
+                className="w-full px-3.5 py-2.5 bg-slate-50 hover:bg-slate-100/80 border border-slate-200 focus:border-brand-500 rounded-xl text-xs sm:text-sm font-bold text-slate-800 flex items-center justify-between transition-all shadow-2xs text-left cursor-pointer"
               >
                 <div className="flex items-center gap-2.5">
-                  <div className="w-7 h-7 rounded-lg bg-pegadaian-100 text-pegadaian-800 flex items-center justify-center shrink-0">
+                  <div className="w-7 h-7 rounded-lg bg-brand-100 text-brand-800 flex items-center justify-center shrink-0">
                     <SelectedIcon className="w-4 h-4" />
                   </div>
                   <span>{selectedCatObj.label}</span>
                 </div>
-                <ChevronDown className={`w-4 h-4 text-slate-400 transition-transform duration-200 ${isCategoryDropdownOpen ? 'rotate-180 text-pegadaian-600' : ''}`} />
+                <ChevronDown className={`w-4 h-4 text-slate-400 transition-transform duration-200 ${isCategoryDropdownOpen ? 'rotate-180 text-brand-600' : ''}`} />
               </button>
 
               {/* Custom Dropdown Menu */}
@@ -388,12 +388,12 @@ export const ReportFormModal: React.FC<ReportFormModalProps> = ({
                         }}
                         className={`w-full px-3.5 py-2.5 text-left text-xs sm:text-sm flex items-center justify-between transition-all ${
                           isSelected 
-                            ? 'bg-pegadaian-50 text-pegadaian-900 font-extrabold' 
+                            ? 'bg-brand-50 text-brand-900 font-extrabold' 
                             : 'text-slate-700 hover:bg-slate-50 hover:text-slate-900 font-medium'
                         }`}
                       >
                         <div className="flex items-center gap-2.5">
-                          <div className={`w-6 h-6 rounded-md flex items-center justify-center shrink-0 ${isSelected ? 'bg-pegadaian-600 text-white' : 'bg-slate-100 text-slate-600'}`}>
+                          <div className={`w-6 h-6 rounded-md flex items-center justify-center shrink-0 ${isSelected ? 'bg-brand-600 text-white' : 'bg-slate-100 text-slate-600'}`}>
                             <Icon className="w-3.5 h-3.5" />
                           </div>
                           <span>{cat.label}</span>
@@ -403,7 +403,7 @@ export const ReportFormModal: React.FC<ReportFormModalProps> = ({
                             </span>
                           )}
                         </div>
-                        {isSelected && <Check className="w-4 h-4 text-pegadaian-700" />}
+                        {isSelected && <Check className="w-4 h-4 text-brand-700" />}
                       </button>
                     );
                   })}
@@ -413,7 +413,7 @@ export const ReportFormModal: React.FC<ReportFormModalProps> = ({
 
             {/* Smart Detection Box: Real Recurring Issues from User History */}
             {categoryDetectedIssues.length > 0 && (
-              <div className="bg-gradient-to-br from-amber-50/70 via-slate-50 to-emerald-50/50 p-3.5 rounded-2xl border border-amber-200/70 space-y-2.5 shadow-2xs">
+              <div className="bg-gradient-to-br from-amber-50/70 via-slate-50 to-sky-50/50 p-3.5 rounded-2xl border border-amber-200/70 space-y-2.5 shadow-2xs">
                 <div className="flex items-center justify-between">
                   <div className="flex items-center gap-1.5 text-xs font-bold text-amber-950">
                     <Flame className="w-4 h-4 fill-amber-500 text-amber-600 animate-pulse" />
@@ -427,7 +427,7 @@ export const ReportFormModal: React.FC<ReportFormModalProps> = ({
                         setCategoryFilter(formData.category);
                         setIsHistoryModalOpen(true);
                       }}
-                      className="text-[11px] font-bold text-pegadaian-700 hover:text-pegadaian-800 hover:underline flex items-center gap-0.5 cursor-pointer"
+                      className="text-[11px] font-bold text-brand-700 hover:text-brand-800 hover:underline flex items-center gap-0.5 cursor-pointer"
                     >
                       <span>Lihat Semua ({categoryDetectedIssues.length})</span>
                       <ArrowRight className="w-3 h-3" />
@@ -472,7 +472,7 @@ export const ReportFormModal: React.FC<ReportFormModalProps> = ({
                     onChange={(e) => setFormData({ ...formData, nama: e.target.value })}
                     className={`w-full pl-10 pr-3.5 py-2.5 rounded-xl border text-xs sm:text-sm ${
                       errors.nama ? 'border-red-400 bg-red-50/30' : 'border-slate-200 bg-slate-50'
-                    } focus:bg-white focus:outline-none focus:ring-2 focus:ring-pegadaian-500 transition-all font-medium text-slate-800`}
+                    } focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-500 transition-all font-medium text-slate-800`}
                   />
                 </div>
                 {errors.nama && <p className="text-[11px] text-red-500 font-semibold mt-1">{errors.nama}</p>}
@@ -492,7 +492,7 @@ export const ReportFormModal: React.FC<ReportFormModalProps> = ({
                     onChange={(e) => setFormData({ ...formData, unitKerja: e.target.value })}
                     className={`w-full pl-10 pr-3.5 py-2.5 rounded-xl border text-xs sm:text-sm ${
                       errors.unitKerja ? 'border-red-400 bg-red-50/30' : 'border-slate-200 bg-slate-50'
-                    } focus:bg-white focus:outline-none focus:ring-2 focus:ring-pegadaian-500 transition-all font-medium text-slate-800`}
+                    } focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-500 transition-all font-medium text-slate-800`}
                   />
                 </div>
                 {errors.unitKerja && <p className="text-[11px] text-red-500 font-semibold mt-1">{errors.unitKerja}</p>}
@@ -525,7 +525,7 @@ export const ReportFormModal: React.FC<ReportFormModalProps> = ({
                 }}
                 className={`w-full px-3.5 py-2.5 rounded-xl border text-xs sm:text-sm ${
                   errors.deskripsiPermohonan ? 'border-red-400 bg-red-50/30' : 'border-slate-200 bg-slate-50'
-                } focus:bg-white focus:outline-none focus:ring-2 focus:ring-pegadaian-500 transition-all font-medium text-slate-800 leading-relaxed`}
+                } focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-500 transition-all font-medium text-slate-800 leading-relaxed`}
               />
               {errors.deskripsiPermohonan && <p className="text-[11px] text-red-500 font-semibold mt-1">{errors.deskripsiPermohonan}</p>}
 
@@ -551,10 +551,10 @@ export const ReportFormModal: React.FC<ReportFormModalProps> = ({
                       <div
                         key={sug.id}
                         onClick={() => handleApplyIssue(sug)}
-                        className="p-2 rounded-xl bg-slate-50 hover:bg-emerald-50/80 border border-slate-200/70 hover:border-emerald-300 transition-all cursor-pointer text-left space-y-1 group"
+                        className="p-2 rounded-xl bg-slate-50 hover:bg-sky-50/80 border border-slate-200/70 hover:border-sky-300 transition-all cursor-pointer text-left space-y-1 group"
                       >
                         <div className="flex items-center justify-between gap-2">
-                          <span className="text-xs font-bold text-slate-800 group-hover:text-emerald-900 truncate">
+                          <span className="text-xs font-bold text-slate-800 group-hover:text-sky-900 truncate">
                             {sug.title}
                           </span>
                           <div className="flex items-center gap-1.5 shrink-0">
@@ -563,14 +563,14 @@ export const ReportFormModal: React.FC<ReportFormModalProps> = ({
                                 {sug.frequency}x di riwayat
                               </span>
                             )}
-                            <span className="text-[10px] text-emerald-700 font-bold group-hover:underline flex items-center gap-0.5">
+                            <span className="text-[10px] text-sky-700 font-bold group-hover:underline flex items-center gap-0.5">
                               <span>Terapkan Solusi</span>
                               <ArrowRight className="w-3 h-3" />
                             </span>
                           </div>
                         </div>
                         <p className="text-[11px] text-slate-600 line-clamp-1">
-                          <strong className="text-emerald-700">Solusi:</strong> {sug.solusi}
+                          <strong className="text-sky-700">Solusi:</strong> {sug.solusi}
                         </p>
                       </div>
                     ))}
@@ -591,7 +591,7 @@ export const ReportFormModal: React.FC<ReportFormModalProps> = ({
                 onChange={(e) => setFormData({ ...formData, solusiIssue: e.target.value })}
                 className={`w-full px-3.5 py-2.5 rounded-xl border text-xs sm:text-sm ${
                   errors.solusiIssue ? 'border-red-400 bg-red-50/30' : 'border-slate-200 bg-slate-50'
-                } focus:bg-white focus:outline-none focus:ring-2 focus:ring-pegadaian-500 transition-all font-medium text-slate-800 leading-relaxed`}
+                } focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-500 transition-all font-medium text-slate-800 leading-relaxed`}
               />
               {errors.solusiIssue && <p className="text-[11px] text-red-500 font-semibold mt-1">{errors.solusiIssue}</p>}
             </div>
@@ -617,11 +617,11 @@ export const ReportFormModal: React.FC<ReportFormModalProps> = ({
                       onClick={() => setFormData({ ...formData, metodePenanganan: m.value as MetodePenanganan })}
                       className={`flex items-center justify-center gap-2 py-2.5 px-2 sm:px-3 rounded-xl border text-xs font-extrabold transition-all cursor-pointer ${
                         isSelected
-                          ? 'bg-emerald-50 border-emerald-500 text-emerald-900 ring-2 ring-emerald-500/20 shadow-xs'
+                          ? 'bg-sky-50 border-sky-500 text-sky-900 ring-2 ring-sky-500/20 shadow-xs'
                           : 'bg-slate-50 border-slate-200 text-slate-700 hover:bg-slate-100 hover:border-slate-300'
                       }`}
                     >
-                      <Icon className={`w-3.5 h-3.5 shrink-0 ${isSelected ? 'text-emerald-600' : 'text-slate-400'}`} />
+                      <Icon className={`w-3.5 h-3.5 shrink-0 ${isSelected ? 'text-sky-600' : 'text-slate-400'}`} />
                       <span className="truncate">{m.label}</span>
                     </button>
                   );
@@ -641,7 +641,7 @@ export const ReportFormModal: React.FC<ReportFormModalProps> = ({
                   placeholder="Nama Petugas IT / PIC"
                   value={formData.picSupport}
                   onChange={(e) => setFormData({ ...formData, picSupport: e.target.value })}
-                  className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-pegadaian-500 text-xs sm:text-sm text-slate-800 font-medium"
+                  className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-500 text-xs sm:text-sm text-slate-800 font-medium"
                 />
               </div>
 
@@ -654,7 +654,7 @@ export const ReportFormModal: React.FC<ReportFormModalProps> = ({
                   type="date"
                   value={formData.tanggalPengerjaan}
                   onChange={(e) => setFormData({ ...formData, tanggalPengerjaan: e.target.value, tanggalSelesai: e.target.value })}
-                  className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-pegadaian-500 text-xs sm:text-sm text-slate-800 font-semibold cursor-pointer"
+                  className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-500 text-xs sm:text-sm text-slate-800 font-semibold cursor-pointer"
                 />
               </div>
             </div>
@@ -669,7 +669,7 @@ export const ReportFormModal: React.FC<ReportFormModalProps> = ({
                   type="time"
                   value={formData.waktuMulai}
                   onChange={(e) => setFormData({ ...formData, waktuMulai: e.target.value })}
-                  className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-pegadaian-500 text-xs sm:text-sm font-mono font-bold text-slate-800 cursor-pointer"
+                  className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-500 text-xs sm:text-sm font-mono font-bold text-slate-800 cursor-pointer"
                 />
               </div>
 
@@ -681,7 +681,7 @@ export const ReportFormModal: React.FC<ReportFormModalProps> = ({
                   type="time"
                   value={formData.waktuSelesai}
                   onChange={(e) => setFormData({ ...formData, waktuSelesai: e.target.value })}
-                  className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-pegadaian-500 text-xs sm:text-sm font-mono font-bold text-slate-800 cursor-pointer"
+                  className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-500 text-xs sm:text-sm font-mono font-bold text-slate-800 cursor-pointer"
                 />
               </div>
             </div>
@@ -701,7 +701,7 @@ export const ReportFormModal: React.FC<ReportFormModalProps> = ({
               type="submit"
               form="report-modal-form"
               disabled={isSubmitting}
-              className="flex items-center gap-1.5 px-5 py-2.5 rounded-xl bg-gradient-to-r from-pegadaian-600 to-emerald-600 hover:from-pegadaian-700 hover:to-emerald-700 text-white font-extrabold text-xs shadow-md shadow-pegadaian-600/20 active:scale-95 transition-all disabled:opacity-50 cursor-pointer"
+              className="flex items-center gap-1.5 px-5 py-2.5 rounded-xl bg-gradient-to-r from-brand-600 to-sky-600 hover:from-brand-700 hover:to-sky-700 text-white font-extrabold text-xs shadow-md shadow-brand-600/20 active:scale-95 transition-all disabled:opacity-50 cursor-pointer"
             >
               {isSubmitting ? (
                 <>
@@ -738,7 +738,7 @@ export const ReportFormModal: React.FC<ReportFormModalProps> = ({
                 <div>
                   <div className="flex items-center gap-2">
                     <h3 className="text-base font-extrabold tracking-tight">Deteksi Kasus & Masalah Berulang</h3>
-                    <span className="flex items-center gap-1 text-[10px] bg-emerald-500/20 border border-emerald-400/30 text-emerald-300 px-2 py-0.5 rounded-full font-bold">
+                    <span className="flex items-center gap-1 text-[10px] bg-sky-500/20 border border-sky-400/30 text-sky-300 px-2 py-0.5 rounded-full font-bold">
                       <TrendingUp className="w-2.5 h-2.5" />
                       <span>{existingReports.length} Laporan Nyata Dianalisis</span>
                     </span>
@@ -766,7 +766,7 @@ export const ReportFormModal: React.FC<ReportFormModalProps> = ({
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
                   autoFocus
-                  className="w-full pl-10 pr-3.5 py-2 bg-white border border-slate-200 rounded-xl text-xs sm:text-sm font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-pegadaian-500"
+                  className="w-full pl-10 pr-3.5 py-2 bg-white border border-slate-200 rounded-xl text-xs sm:text-sm font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-brand-500"
                 />
                 {searchQuery && (
                   <button
@@ -802,12 +802,12 @@ export const ReportFormModal: React.FC<ReportFormModalProps> = ({
                       onClick={() => setCategoryFilter(c.value)}
                       className={`px-2.5 py-1 rounded-lg font-bold shrink-0 transition-colors flex items-center gap-1.5 cursor-pointer ${
                         isSelected
-                          ? 'bg-pegadaian-700 text-white'
+                          ? 'bg-brand-700 text-white'
                           : 'bg-white border border-slate-200 text-slate-600 hover:bg-slate-100'
                       }`}
                     >
                       <span>{c.label}</span>
-                      <span className={`text-[10px] px-1.5 py-0.2 rounded-full ${isSelected ? 'bg-pegadaian-900 text-emerald-200' : 'bg-slate-100 text-slate-600'}`}>
+                      <span className={`text-[10px] px-1.5 py-0.2 rounded-full ${isSelected ? 'bg-brand-900 text-sky-200' : 'bg-slate-100 text-slate-600'}`}>
                         {count}
                       </span>
                     </button>
@@ -823,14 +823,14 @@ export const ReportFormModal: React.FC<ReportFormModalProps> = ({
                   <div
                     key={item.id}
                     onClick={() => handleApplyIssue(item)}
-                    className="group bg-white p-4 rounded-2xl border border-slate-200/80 hover:border-emerald-500/70 hover:shadow-md transition-all cursor-pointer space-y-2.5 relative"
+                    className="group bg-white p-4 rounded-2xl border border-slate-200/80 hover:border-sky-500/70 hover:shadow-md transition-all cursor-pointer space-y-2.5 relative"
                   >
                     <div className="flex items-start justify-between gap-3">
                       <div className="flex items-center gap-2 flex-wrap">
-                        <span className="text-xs font-extrabold text-slate-900 group-hover:text-pegadaian-800 transition-colors">
+                        <span className="text-xs font-extrabold text-slate-900 group-hover:text-brand-800 transition-colors">
                           {item.title}
                         </span>
-                        <span className="text-[10px] font-bold px-2 py-0.5 rounded-md bg-emerald-100/80 text-emerald-800 border border-emerald-200/60">
+                        <span className="text-[10px] font-bold px-2 py-0.5 rounded-md bg-sky-100/80 text-sky-800 border border-sky-200/60">
                           {item.category}
                         </span>
                         <span className="text-[10px] font-semibold px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">
@@ -852,7 +852,7 @@ export const ReportFormModal: React.FC<ReportFormModalProps> = ({
                       <div className="flex items-center gap-2 shrink-0">
                         <button
                           type="button"
-                          className="flex items-center gap-1 text-xs font-bold text-emerald-700 bg-emerald-50 group-hover:bg-emerald-600 group-hover:text-white px-3 py-1.5 rounded-xl transition-all shadow-2xs cursor-pointer"
+                          className="flex items-center gap-1 text-xs font-bold text-sky-700 bg-sky-50 group-hover:bg-sky-600 group-hover:text-white px-3 py-1.5 rounded-xl transition-all shadow-2xs cursor-pointer"
                         >
                           <span>Terapkan</span>
                           <ArrowRight className="w-3.5 h-3.5" />
@@ -870,7 +870,7 @@ export const ReportFormModal: React.FC<ReportFormModalProps> = ({
                         </p>
                       </div>
                       <div>
-                        <span className="text-[10px] font-bold text-emerald-700 uppercase tracking-wider block mb-0.5">
+                        <span className="text-[10px] font-bold text-sky-700 uppercase tracking-wider block mb-0.5">
                           Solusi & Tindakan Historis:
                         </span>
                         <p className="text-slate-700 line-clamp-2 leading-relaxed">

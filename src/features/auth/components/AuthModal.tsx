@@ -175,21 +175,21 @@ export const AuthModal: React.FC<AuthModalProps> = ({
       <div className="relative w-full max-w-md bg-white rounded-3xl shadow-2xl overflow-hidden border border-slate-100 animate-in fade-in zoom-in duration-200">
 
         {/* Header Gradient */}
-        <div className="bg-gradient-to-r from-pegadaian-800 via-pegadaian-700 to-pegadaian-800 px-6 py-6 text-white relative">
+        <div className="bg-gradient-to-r from-brand-800 via-brand-700 to-brand-800 px-6 py-6 text-white relative">
           <button
             onClick={onClose}
-            className="absolute top-4 right-4 p-1.5 rounded-full text-emerald-100 hover:text-white hover:bg-white/20 transition-all"
+            className="absolute top-4 right-4 p-1.5 rounded-full text-sky-100 hover:text-white hover:bg-white/20 transition-all"
           >
             <X className="w-5 h-5" />
           </button>
 
           <div className="flex items-center gap-3">
-            <div className="bg-white p-2 rounded-2xl shadow-md border border-emerald-100">
-              <img src="/logo-pegadaian2.png" alt="Pegadaian" className="h-7 w-auto object-contain" />
+            <div className="bg-white p-2 rounded-2xl shadow-md border border-sky-100">
+              <ShieldCheck className="w-7 h-7 text-brand-700" />
             </div>
             <div>
               <h2 className="text-lg font-bold tracking-tight">Portal Akses Support</h2>
-              <p className="text-xs text-emerald-100/90 font-medium">Sistem Laporan Manage Service Pegadaian</p>
+              <p className="text-xs text-sky-100/90 font-medium">Sistem Pelaporan Manage Service IT</p>
             </div>
           </div>
 
@@ -200,8 +200,8 @@ export const AuthModal: React.FC<AuthModalProps> = ({
                 type="button"
                 onClick={() => handleSwitchTab('login')}
                 className={`py-2 text-xs font-bold rounded-lg transition-all flex items-center justify-center gap-1.5 ${activeTab === 'login'
-                  ? 'bg-white text-pegadaian-800 shadow-md'
-                  : 'text-emerald-100 hover:text-white hover:bg-white/5'
+                  ? 'bg-white text-brand-800 shadow-md'
+                  : 'text-sky-100 hover:text-white hover:bg-white/5'
                   }`}
               >
                 <LogIn className="w-3.5 h-3.5" />
@@ -211,8 +211,8 @@ export const AuthModal: React.FC<AuthModalProps> = ({
                 type="button"
                 onClick={() => handleSwitchTab('register')}
                 className={`py-2 text-xs font-bold rounded-lg transition-all flex items-center justify-center gap-1.5 ${activeTab === 'register'
-                  ? 'bg-white text-pegadaian-800 shadow-md'
-                  : 'text-emerald-100 hover:text-white hover:bg-white/5'
+                  ? 'bg-white text-brand-800 shadow-md'
+                  : 'text-sky-100 hover:text-white hover:bg-white/5'
                   }`}
               >
                 <UserPlus className="w-3.5 h-3.5" />
@@ -224,7 +224,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({
               <button
                 type="button"
                 onClick={() => handleSwitchTab('login')}
-                className="text-xs font-bold text-emerald-100 hover:text-white flex items-center gap-1 bg-white/10 px-3 py-1.5 rounded-lg border border-white/20"
+                className="text-xs font-bold text-sky-100 hover:text-white flex items-center gap-1 bg-white/10 px-3 py-1.5 rounded-lg border border-white/20"
               >
                 <ArrowLeft className="w-3.5 h-3.5" />
                 <span>Kembali ke Login</span>
@@ -243,8 +243,8 @@ export const AuthModal: React.FC<AuthModalProps> = ({
           )}
 
           {successMsg && (
-            <div className="p-3.5 bg-emerald-50 border border-emerald-200 text-emerald-800 rounded-xl text-xs font-semibold flex items-center gap-2">
-              <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
+            <div className="p-3.5 bg-sky-50 border border-sky-200 text-sky-800 rounded-xl text-xs font-semibold flex items-center gap-2">
+              <CheckCircle2 className="w-4 h-4 text-sky-600 shrink-0" />
               <span>{successMsg}</span>
             </div>
           )}
@@ -264,7 +264,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({
                     placeholder="Contoh: nama anda atau email anda"
                     value={nameOrEmail}
                     onChange={(e) => setNameOrEmail(e.target.value)}
-                    className="w-full pl-10 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-semibold text-slate-800 focus:bg-white focus:outline-none focus:ring-2 focus:ring-pegadaian-500/20 focus:border-pegadaian-600 transition-all"
+                    className="w-full pl-10 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-semibold text-slate-800 focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-500/20 focus:border-brand-600 transition-all"
                   />
                 </div>
               </div>
@@ -278,7 +278,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({
                   <button
                     type="button"
                     onClick={() => handleSwitchTab('forgot')}
-                    className="text-[11px] text-pegadaian-700 hover:text-pegadaian-800 font-bold hover:underline"
+                    className="text-[11px] text-brand-700 hover:text-brand-800 font-bold hover:underline"
                   >
                     Lupa Kata Sandi?
                   </button>
@@ -291,7 +291,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({
                     placeholder="••••••••"
                     value={password}
                     onChange={(e) => setPassword(e.target.value)}
-                    className="w-full pl-10 pr-10 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-semibold text-slate-800 focus:bg-white focus:outline-none focus:ring-2 focus:ring-pegadaian-500/20 focus:border-pegadaian-600 transition-all"
+                    className="w-full pl-10 pr-10 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-semibold text-slate-800 focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-500/20 focus:border-brand-600 transition-all"
                   />
                   <button
                     type="button"
@@ -320,7 +320,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({
                     placeholder="Contoh: Alzi Rahmana Putra"
                     value={displayName}
                     onChange={(e) => setDisplayName(e.target.value)}
-                    className="w-full pl-10 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-semibold text-slate-800 focus:bg-white focus:outline-none focus:ring-2 focus:ring-pegadaian-500/20 focus:border-pegadaian-600 transition-all"
+                    className="w-full pl-10 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-semibold text-slate-800 focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-500/20 focus:border-brand-600 transition-all"
                   />
                 </div>
               </div>
@@ -338,7 +338,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({
                     placeholder="Contoh: alziputra@gmail.com"
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
-                    className="w-full pl-10 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-semibold text-slate-800 focus:bg-white focus:outline-none focus:ring-2 focus:ring-pegadaian-500/20 focus:border-pegadaian-600 transition-all"
+                    className="w-full pl-10 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-semibold text-slate-800 focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-500/20 focus:border-brand-600 transition-all"
                   />
                 </div>
               </div>
@@ -364,8 +364,8 @@ export const AuthModal: React.FC<AuthModalProps> = ({
                     }}
                     className={`w-full flex items-center justify-between pl-10 pr-3 py-2.5 bg-slate-50 border rounded-xl text-xs font-semibold text-left text-slate-800 transition-all ${
                       isKanwilOpen
-                        ? 'bg-white border-pegadaian-600 ring-2 ring-pegadaian-500/20'
-                        : 'border-slate-200 hover:border-emerald-300 focus:bg-white focus:outline-none focus:ring-2 focus:ring-pegadaian-500/20 focus:border-pegadaian-600'
+                        ? 'bg-white border-brand-600 ring-2 ring-brand-500/20'
+                        : 'border-slate-200 hover:border-sky-300 focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-500/20 focus:border-brand-600'
                     }`}
                   >
                     <span className="truncate">{kanwil}</span>
@@ -411,12 +411,12 @@ export const AuthModal: React.FC<AuthModalProps> = ({
                             }}
                             className={`flex w-full items-center justify-between rounded-lg px-3 py-2.5 text-left text-xs transition-colors ${
                               selected
-                                ? 'bg-emerald-50 font-bold text-emerald-800'
+                                ? 'bg-sky-50 font-bold text-sky-800'
                                 : 'font-medium text-slate-700 hover:bg-slate-50'
-                            } focus:bg-emerald-50 focus:outline-none`}
+                            } focus:bg-sky-50 focus:outline-none`}
                           >
                             <span>{item}</span>
-                            {selected && <CheckCircle2 className="ml-3 h-4 w-4 shrink-0 text-emerald-600" />}
+                            {selected && <CheckCircle2 className="ml-3 h-4 w-4 shrink-0 text-sky-600" />}
                           </button>
                         );
                       })}
@@ -439,7 +439,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({
                     placeholder="Minimal 6 karakter"
                     value={password}
                     onChange={(e) => setPassword(e.target.value)}
-                    className="w-full pl-10 pr-10 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-semibold text-slate-800 focus:bg-white focus:outline-none focus:ring-2 focus:ring-pegadaian-500/20 focus:border-pegadaian-600 transition-all"
+                    className="w-full pl-10 pr-10 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-semibold text-slate-800 focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-500/20 focus:border-brand-600 transition-all"
                   />
                   <button
                     type="button"
@@ -465,7 +465,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({
                     placeholder="Ulangi kata sandi"
                     value={password ? confirmPassword : ''}
                     onChange={(e) => setConfirmPassword(e.target.value)}
-                    className="w-full pl-10 pr-10 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-semibold text-slate-800 focus:bg-white focus:outline-none focus:ring-2 focus:ring-pegadaian-500/20 focus:border-pegadaian-600 transition-all"
+                    className="w-full pl-10 pr-10 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-semibold text-slate-800 focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-500/20 focus:border-brand-600 transition-all"
                   />
                   <button
                     type="button"
@@ -483,7 +483,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({
             <>
               <div className="text-left space-y-1">
                 <h3 className="text-sm font-bold text-slate-800 flex items-center gap-2">
-                  <KeyRound className="w-4 h-4 text-pegadaian-600" />
+                  <KeyRound className="w-4 h-4 text-brand-600" />
                   <span>Reset Kata Sandi Akun</span>
                 </h3>
                 <p className="text-xs text-slate-500 font-medium">
@@ -503,7 +503,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({
                     placeholder="nama@gmail.com"
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
-                    className="w-full pl-10 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-semibold text-slate-800 focus:bg-white focus:outline-none focus:ring-2 focus:ring-pegadaian-500/20 focus:border-pegadaian-600 transition-all"
+                    className="w-full pl-10 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-semibold text-slate-800 focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-500/20 focus:border-brand-600 transition-all"
                   />
                 </div>
               </div>
@@ -514,7 +514,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({
           <button
             type="submit"
             disabled={loading}
-            className="w-full py-3 px-4 bg-gradient-to-r from-pegadaian-600 to-pegadaian-700 hover:from-pegadaian-700 hover:to-pegadaian-800 text-white font-extrabold rounded-xl shadow-lg shadow-pegadaian-600/20 active:scale-[0.99] transition-all flex items-center justify-center gap-2 text-xs"
+            className="w-full py-3 px-4 bg-gradient-to-r from-brand-600 to-brand-700 hover:from-brand-700 hover:to-brand-800 text-white font-extrabold rounded-xl shadow-lg shadow-brand-600/20 active:scale-[0.99] transition-all flex items-center justify-center gap-2 text-xs"
           >
             {loading ? (
               <>
@@ -548,7 +548,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({
               <button
                 type="button"
                 onClick={() => handleSwitchTab('register')}
-                className="text-pegadaian-700 font-bold hover:underline"
+                className="text-brand-700 font-bold hover:underline"
               >
                 Daftar di sini
               </button>
@@ -559,7 +559,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({
               <button
                 type="button"
                 onClick={() => handleSwitchTab('login')}
-                className="text-pegadaian-700 font-bold hover:underline"
+                className="text-brand-700 font-bold hover:underline"
               >
                 Masuk di sini
               </button>
@@ -570,7 +570,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({
               <button
                 type="button"
                 onClick={() => handleSwitchTab('login')}
-                className="text-pegadaian-700 font-bold hover:underline"
+                className="text-brand-700 font-bold hover:underline"
               >
                 Kembali ke Login
               </button>

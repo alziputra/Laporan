@@ -31,11 +31,11 @@ export const Toast: React.FC<ToastProps> = ({
     <div className="fixed top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-50 animate-in fade-in zoom-in duration-200 w-auto max-w-md px-4 pointer-events-auto">
       <div className={`flex items-center gap-3 px-5 py-3 rounded-2xl shadow-2xl border text-xs sm:text-sm font-bold tracking-wide backdrop-blur-md transition-all ${
         type === 'success'
-          ? 'bg-pegadaian-700/95 text-white border-pegadaian-500 ring-4 ring-pegadaian-600/20'
+          ? 'bg-brand-700/95 text-white border-brand-500 ring-4 ring-brand-600/20'
           : 'bg-red-800/95 text-white border-red-600 ring-4 ring-red-600/20'
       }`}>
         {type === 'success' ? (
-          <CheckCircle2 className="w-5 h-5 text-emerald-300 flex-shrink-0" />
+          <CheckCircle2 className="w-5 h-5 text-sky-300 flex-shrink-0" />
         ) : (
           <AlertCircle className="w-5 h-5 text-red-300 flex-shrink-0" />
         )}

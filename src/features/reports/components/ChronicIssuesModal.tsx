@@ -60,7 +60,7 @@ export const ChronicIssuesModal: React.FC<ChronicIssuesModalProps> = ({
   }, [summary.recommendations, activeTab, searchQuery]);
 
   const handleCopyRecommendation = (item: UnitActionRecommendation) => {
-    const text = `*REKOMENDASI TINDAKAN PREVENTIF MS KANWIL - PT PEGADAIAN*\n` +
+    const text = `*REKOMENDASI TINDAKAN PREVENTIF MS KANWIL*\n` +
       `🏢 *Unit Kerja:* ${item.unitKerja}\n` +
       `⚠️ *Kendala Kronis:* ${item.issueTitle} (${item.frequency}x kejadian)\n` +
       `🎯 *Rekomendasi Tindakan:* ${item.recommendedAction}\n` +
@@ -101,7 +101,7 @@ export const ChronicIssuesModal: React.FC<ChronicIssuesModalProps> = ({
         onClick={(e) => e.stopPropagation()}
       >
         {/* Modal Header */}
-        <div className="bg-gradient-to-r from-slate-900 via-pegadaian-900 to-slate-900 px-5 sm:px-6 py-4 text-white flex items-center justify-between shrink-0 relative z-10 border-b border-emerald-500/30">
+        <div className="bg-gradient-to-r from-slate-900 via-brand-900 to-slate-900 px-5 sm:px-6 py-4 text-white flex items-center justify-between shrink-0 relative z-10 border-b border-sky-500/30">
           <div className="flex items-center gap-3">
             <div className="p-2.5 bg-amber-500/20 rounded-2xl border border-amber-400/30 shrink-0 text-amber-300">
               <ShieldAlert className="w-6 h-6" />
@@ -113,7 +113,7 @@ export const ChronicIssuesModal: React.FC<ChronicIssuesModalProps> = ({
                   Problem Management
                 </span>
               </h3>
-              <p className="text-xs text-emerald-200/90 mt-0.5">
+              <p className="text-xs text-sky-200/90 mt-0.5">
                 Mendeteksi unit yang sering menghubungi MS Kanwil dan memberikan rekomendasi tindakan tuntas
               </p>
             </div>
@@ -219,7 +219,7 @@ export const ChronicIssuesModal: React.FC<ChronicIssuesModalProps> = ({
               placeholder="Cari nama unit..."
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              className="w-full pl-8 pr-3 py-1.5 rounded-xl border border-slate-200 text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-pegadaian-500 bg-slate-50 font-medium"
+              className="w-full pl-8 pr-3 py-1.5 rounded-xl border border-slate-200 text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-brand-500 bg-slate-50 font-medium"
             />
           </div>
         </div>
@@ -228,7 +228,7 @@ export const ChronicIssuesModal: React.FC<ChronicIssuesModalProps> = ({
         <div className="p-4 overflow-y-auto space-y-3.5 divide-y divide-slate-100 flex-1">
           {filteredList.length === 0 ? (
             <div className="py-16 text-center text-slate-400 flex flex-col items-center justify-center">
-              <div className="w-12 h-12 rounded-2xl bg-emerald-50 text-emerald-600 flex items-center justify-center mb-2">
+              <div className="w-12 h-12 rounded-2xl bg-sky-50 text-sky-600 flex items-center justify-center mb-2">
                 <CheckCircle2 className="w-6 h-6" />
               </div>
               <p className="font-bold text-slate-700 text-sm">Tidak Ada Kendala Kronis</p>
@@ -298,8 +298,8 @@ export const ChronicIssuesModal: React.FC<ChronicIssuesModalProps> = ({
                   {/* Recommendation Highlight Box */}
                   <div className="mt-3 p-3 bg-white rounded-xl border border-slate-200 shadow-2xs">
                     <div className="flex items-center justify-between gap-2 mb-1">
-                      <span className="text-[10px] font-black uppercase tracking-wider text-emerald-800 flex items-center gap-1">
-                        <Sparkles className="w-3 h-3 text-emerald-600" />
+                      <span className="text-[10px] font-black uppercase tracking-wider text-sky-800 flex items-center gap-1">
+                        <Sparkles className="w-3 h-3 text-sky-600" />
                         <span>Rekomendasi Aksi Permanen:</span>
                       </span>
                       <span className={`text-[10px] font-bold px-2 py-0.5 rounded-md ${
@@ -324,7 +324,7 @@ export const ChronicIssuesModal: React.FC<ChronicIssuesModalProps> = ({
                       <button
                         type="button"
                         onClick={() => setExpandedCardId(isExpanded ? null : item.id)}
-                        className="text-[11px] font-bold text-slate-600 hover:text-emerald-700 flex items-center gap-1 cursor-pointer transition-colors"
+                        className="text-[11px] font-bold text-slate-600 hover:text-sky-700 flex items-center gap-1 cursor-pointer transition-colors"
                       >
                         {isExpanded ? <ChevronUp className="w-3.5 h-3.5" /> : <ChevronDown className="w-3.5 h-3.5" />}
                         <span>{isExpanded ? 'Sembunyikan' : `Lihat riwayat ${item.relatedReports.length} laporan terkait di unit ini`}</span>
@@ -345,7 +345,7 @@ export const ChronicIssuesModal: React.FC<ChronicIssuesModalProps> = ({
                                 <span className="text-slate-400">Permohonan:</span> {r.deskripsiPermohonan}
                               </p>
                               {r.solusiIssue && (
-                                <p className="text-emerald-700 font-medium line-clamp-1 mt-0.5">
+                                <p className="text-sky-700 font-medium line-clamp-1 mt-0.5">
                                   <span className="text-slate-400">Solusi sebelumnya:</span> {r.solusiIssue}
                                 </p>
                               )}
@@ -363,7 +363,7 @@ export const ChronicIssuesModal: React.FC<ChronicIssuesModalProps> = ({
                       onClick={() => handleCopyRecommendation(item)}
                       className={`flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold transition-all border cursor-pointer active:scale-95 ${
                         isCopied
-                          ? 'bg-emerald-600 text-white border-emerald-600 shadow-xs'
+                          ? 'bg-sky-600 text-white border-sky-600 shadow-xs'
                           : 'bg-white hover:bg-slate-100 text-slate-700 border-slate-200'
                       }`}
                       title="Salin ringkasan rekomendasi untuk memo / WhatsApp ke pimpinan"
@@ -392,7 +392,7 @@ export const ChronicIssuesModal: React.FC<ChronicIssuesModalProps> = ({
                           onOpenAddReportWithUnit(item.unitKerja);
                           onClose();
                         }}
-                        className="flex items-center gap-1 px-3 py-1.5 bg-pegadaian-700 hover:bg-pegadaian-800 text-white rounded-xl text-xs font-bold transition-all shadow-xs active:scale-95 cursor-pointer"
+                        className="flex items-center gap-1 px-3 py-1.5 bg-brand-700 hover:bg-brand-800 text-white rounded-xl text-xs font-bold transition-all shadow-xs active:scale-95 cursor-pointer"
                         title="Buat tiket tindak lanjut baru untuk unit ini"
                       >
                         <PlusCircle className="w-3.5 h-3.5" />

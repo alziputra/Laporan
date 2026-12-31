@@ -23,11 +23,11 @@ export const RunningTextBanner: React.FC = () => {
   const marqueeContent = messages.join('   •••   ');
 
   return (
-    <div className="bg-slate-900 border-b border-emerald-500/30 text-white text-[11px] sm:text-xs flex items-center overflow-hidden h-7 sm:h-8 select-none shadow-inner">
+    <div className="bg-slate-900 border-b border-sky-500/30 text-white text-[11px] sm:text-xs flex items-center overflow-hidden h-7 sm:h-8 select-none shadow-inner">
       {/* Fixed Left Badge */}
-      <div className="bg-gradient-to-r from-emerald-600 to-emerald-700 text-white font-extrabold px-2.5 sm:px-3.5 h-full flex items-center gap-1.5 shrink-0 z-10 shadow-md border-r border-emerald-400/40 text-[10px] sm:text-[11px] uppercase tracking-wider">
+      <div className="bg-gradient-to-r from-sky-600 to-sky-700 text-white font-extrabold px-2.5 sm:px-3.5 h-full flex items-center gap-1.5 shrink-0 z-10 shadow-md border-r border-sky-400/40 text-[10px] sm:text-[11px] uppercase tracking-wider">
         <span className="w-1.5 h-1.5 rounded-full bg-amber-300 animate-ping" />
-        <ShieldCheck className="w-3.5 h-3.5 text-emerald-200 shrink-0" />
+        <ShieldCheck className="w-3.5 h-3.5 text-sky-200 shrink-0" />
         <span className="hidden sm:inline">Info & Keamanan</span>
         <span className="inline sm:hidden">Info</span>
       </div>

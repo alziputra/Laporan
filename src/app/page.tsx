@@ -139,7 +139,7 @@ export default function DashboardPage() {
       <main className="flex-1 max-w-7xl w-full mx-auto px-3 sm:px-6 md:px-8 py-3.5 sm:py-6 pb-24 md:pb-6">
         {authLoading || (userProfile && isAdmin) ? (
           <div className="py-24 flex flex-col items-center justify-center space-y-3">
-            <Loader2 className="w-8 h-8 animate-spin text-pegadaian-600" />
+            <Loader2 className="w-8 h-8 animate-spin text-brand-600" />
             <p className="text-xs font-semibold text-slate-500">
               {isAdmin
                 ? 'Mengarahkan ke Halaman Admin...'
@@ -148,7 +148,7 @@ export default function DashboardPage() {
           </div>
         ) : loading ? (
           <div className="py-24 flex flex-col items-center justify-center space-y-3">
-            <Loader2 className="w-8 h-8 animate-spin text-pegadaian-600" />
+            <Loader2 className="w-8 h-8 animate-spin text-brand-600" />
             <p className="text-xs font-semibold text-slate-500">Memuat data laporan...</p>
           </div>
         ) : (
@@ -174,7 +174,7 @@ export default function DashboardPage() {
       <div className="fixed bottom-4 right-4 z-40 block md:hidden">
         <button
           onClick={() => handleOpenAddModal()}
-          className="flex items-center gap-2 bg-gradient-to-r from-pegadaian-600 to-pegadaian-700 hover:from-pegadaian-700 hover:to-pegadaian-800 text-white font-extrabold px-4 py-3 rounded-full shadow-2xl transition-all active:scale-95 border-2 border-white ring-4 ring-pegadaian-600/20"
+          className="flex items-center gap-2 bg-gradient-to-r from-brand-600 to-brand-700 hover:from-brand-700 hover:to-brand-800 text-white font-extrabold px-4 py-3 rounded-full shadow-2xl transition-all active:scale-95 border-2 border-white ring-4 ring-brand-600/20"
         >
           <span className="text-xl leading-none">+</span>
           <span className="text-xs font-extrabold tracking-wide">Buat Laporan</span>

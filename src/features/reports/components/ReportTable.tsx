@@ -383,8 +383,8 @@ export const ReportTable: React.FC<ReportTableProps> = ({
 
     if (totalM <= 5) {
       return (
-        <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-mono font-bold bg-emerald-50 text-emerald-700 border border-emerald-200 shadow-2xs">
-          <Zap className="w-3 h-3 text-emerald-500" />
+        <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-mono font-bold bg-sky-50 text-sky-700 border border-sky-200 shadow-2xs">
+          <Zap className="w-3 h-3 text-sky-500" />
           <span>{slaStr}</span>
         </span>
       );
@@ -447,7 +447,7 @@ export const ReportTable: React.FC<ReportTableProps> = ({
         {/* Card 1: Total Laporan dengan Pilihan Tanggal seperti Export Laporan */}
         <div className={`relative bg-white p-3.5 sm:p-4 rounded-2xl border transition-all flex flex-col justify-between ${
           activePreset !== 'all' || startDate || endDate
-            ? 'border-emerald-300 ring-2 ring-emerald-400/20 shadow-md'
+            ? 'border-sky-300 ring-2 ring-sky-400/20 shadow-md'
             : 'border-slate-200/80 shadow-xs hover:border-slate-300'
         }`}>
           <div>
@@ -461,7 +461,7 @@ export const ReportTable: React.FC<ReportTableProps> = ({
                 onClick={() => setIsDateDropdownOpen(!isDateDropdownOpen)}
                 className={`flex items-center gap-1 px-2 py-1 rounded-xl text-[10px] font-extrabold border transition-all cursor-pointer active:scale-95 ${
                   activePreset !== 'all' || startDate || endDate
-                    ? 'bg-emerald-600 text-white border-emerald-600 shadow-2xs'
+                    ? 'bg-sky-600 text-white border-sky-600 shadow-2xs'
                     : 'bg-slate-50 hover:bg-slate-100 text-slate-700 border-slate-200/90'
                 }`}
                 title="Klik untuk memilih rentang tanggal seperti export laporan"
@@ -477,7 +477,7 @@ export const ReportTable: React.FC<ReportTableProps> = ({
                 <h3 className="text-xl sm:text-2xl lg:text-3xl font-black text-slate-800">
                   {stats.total.toLocaleString('id-ID')}
                 </h3>
-                <p className="text-[10px] sm:text-[11px] text-emerald-600 font-bold mt-0.5 flex items-center gap-1 truncate">
+                <p className="text-[10px] sm:text-[11px] text-sky-600 font-bold mt-0.5 flex items-center gap-1 truncate">
                   <Sparkles className="w-3 h-3 shrink-0" />
                   <span>
                     {selectedCategory !== 'Semua' 
@@ -490,7 +490,7 @@ export const ReportTable: React.FC<ReportTableProps> = ({
               </div>
               <div 
                 onClick={() => setIsDateDropdownOpen(!isDateDropdownOpen)}
-                className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl sm:rounded-2xl bg-pegadaian-50 text-pegadaian-700 flex items-center justify-center border border-pegadaian-100 shrink-0 ml-2 cursor-pointer hover:bg-pegadaian-100 transition-colors"
+                className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl sm:rounded-2xl bg-brand-50 text-brand-700 flex items-center justify-center border border-brand-100 shrink-0 ml-2 cursor-pointer hover:bg-brand-100 transition-colors"
                 title="Pilih Siklus / Rentang Tanggal"
               >
                 <ClipboardList className="w-5 h-5" />
@@ -513,12 +513,12 @@ export const ReportTable: React.FC<ReportTableProps> = ({
             >
               <div className="flex items-center justify-between mb-3 pb-2 border-b border-slate-100">
                 <div className="flex items-center gap-1.5">
-                  <div className="w-6 h-6 rounded-lg bg-emerald-100 text-emerald-800 flex items-center justify-center">
+                  <div className="w-6 h-6 rounded-lg bg-sky-100 text-sky-800 flex items-center justify-center">
                     <Calendar className="w-3.5 h-3.5" />
                   </div>
                   <div>
                     <h4 className="text-xs font-black text-slate-800">Filter Periode Laporan</h4>
-                    <p className="text-[10px] text-slate-400">Siklus cut-off resmi PT. Pegadaian</p>
+                    <p className="text-[10px] text-slate-400">Siklus cut-off laporan</p>
                   </div>
                 </div>
                 <button
@@ -533,7 +533,7 @@ export const ReportTable: React.FC<ReportTableProps> = ({
               {/* 1. Quick Date Presets */}
               <div className="mb-3">
                 <label className="flex items-center gap-1 text-[10px] font-black text-slate-400 uppercase tracking-wider mb-1.5">
-                  <Sparkles className="w-3 h-3 text-emerald-600" />
+                  <Sparkles className="w-3 h-3 text-sky-600" />
                   <span>Pilihan Cepat Tanggal:</span>
                 </label>
                 <div className="grid grid-cols-3 gap-1.5">
@@ -588,7 +588,7 @@ export const ReportTable: React.FC<ReportTableProps> = ({
                         setStartDate(e.target.value);
                         setActivePreset('custom');
                       }}
-                      className="w-full text-xs px-2 py-1.5 rounded-lg border border-slate-200 bg-white font-medium focus:outline-none focus:ring-1 focus:ring-emerald-500"
+                      className="w-full text-xs px-2 py-1.5 rounded-lg border border-slate-200 bg-white font-medium focus:outline-none focus:ring-1 focus:ring-sky-500"
                     />
                   </div>
                   <div>
@@ -600,7 +600,7 @@ export const ReportTable: React.FC<ReportTableProps> = ({
                         setEndDate(e.target.value);
                         setActivePreset('custom');
                       }}
-                      className="w-full text-xs px-2 py-1.5 rounded-lg border border-slate-200 bg-white font-medium focus:outline-none focus:ring-1 focus:ring-emerald-500"
+                      className="w-full text-xs px-2 py-1.5 rounded-lg border border-slate-200 bg-white font-medium focus:outline-none focus:ring-1 focus:ring-sky-500"
                     />
                   </div>
                 </div>
@@ -622,7 +622,7 @@ export const ReportTable: React.FC<ReportTableProps> = ({
                   <button
                     type="button"
                     onClick={() => setIsDateDropdownOpen(false)}
-                    className="flex-1 py-2 text-xs font-extrabold text-white bg-pegadaian-700 hover:bg-pegadaian-800 rounded-xl shadow-xs transition-all text-center cursor-pointer"
+                    className="flex-1 py-2 text-xs font-extrabold text-white bg-brand-700 hover:bg-brand-800 rounded-xl shadow-xs transition-all text-center cursor-pointer"
                   >
                     Terapkan
                   </button>
@@ -635,7 +635,7 @@ export const ReportTable: React.FC<ReportTableProps> = ({
         {/* Card 2: Periode Siklus 13 (Disebelah Semua Laporan) */}
         <div className={`bg-white p-3.5 sm:p-4 rounded-2xl border transition-all flex flex-col justify-between ${
           activePreset === 'cycle13' || activePreset === 'cycle13_next'
-            ? 'border-emerald-300 ring-2 ring-emerald-400/20 shadow-md'
+            ? 'border-sky-300 ring-2 ring-sky-400/20 shadow-md'
             : 'border-slate-200/80 shadow-xs hover:border-slate-300'
         }`}>
           <div>
@@ -643,7 +643,7 @@ export const ReportTable: React.FC<ReportTableProps> = ({
               <p className="text-[10px] sm:text-[11px] font-bold text-slate-400 uppercase tracking-wider truncate">
                 Siklus Cut-Off 13
               </p>
-              <span className="text-[9px] font-extrabold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full border border-emerald-200/60 shrink-0">
+              <span className="text-[9px] font-extrabold text-sky-700 bg-sky-50 px-2 py-0.5 rounded-full border border-sky-200/60 shrink-0">
                 13 s/d 12
               </span>
             </div>
@@ -655,19 +655,19 @@ export const ReportTable: React.FC<ReportTableProps> = ({
                 onClick={() => handlePreset('cycle13')}
                 className={`p-2 rounded-xl border text-left transition-all cursor-pointer group active:scale-95 ${
                   activePreset === 'cycle13'
-                    ? 'bg-emerald-600 text-white border-emerald-600 shadow-2xs ring-2 ring-emerald-400/30'
-                    : 'bg-emerald-50/70 hover:bg-emerald-100/90 border-emerald-200/80 text-emerald-950'
+                    ? 'bg-sky-600 text-white border-sky-600 shadow-2xs ring-2 ring-sky-400/30'
+                    : 'bg-sky-50/70 hover:bg-sky-100/90 border-sky-200/80 text-sky-950'
                 }`}
                 title={`Filter Siklus 13 Lalu (${cycleCounts.cycle1.label})`}
               >
-                <div className={`text-[9px] font-bold truncate ${activePreset === 'cycle13' ? 'text-emerald-100' : 'text-emerald-800'}`}>
+                <div className={`text-[9px] font-bold truncate ${activePreset === 'cycle13' ? 'text-sky-100' : 'text-sky-800'}`}>
                   13 Lalu - 12 Ini
                 </div>
                 <div className="flex items-baseline justify-between mt-1">
-                  <span className={`text-base sm:text-xl font-black ${activePreset === 'cycle13' ? 'text-white' : 'text-emerald-900'}`}>
+                  <span className={`text-base sm:text-xl font-black ${activePreset === 'cycle13' ? 'text-white' : 'text-sky-900'}`}>
                     {cycleCounts.cycle1.count}
                   </span>
-                  <span className={`text-[9px] font-semibold truncate ${activePreset === 'cycle13' ? 'text-emerald-200' : 'text-emerald-600'}`}>
+                  <span className={`text-[9px] font-semibold truncate ${activePreset === 'cycle13' ? 'text-sky-200' : 'text-sky-600'}`}>
                     {cycleCounts.cycle1.label}
                   </span>
                 </div>
@@ -701,7 +701,7 @@ export const ReportTable: React.FC<ReportTableProps> = ({
 
           <div className="mt-2.5 pt-2 border-t border-slate-100 flex items-center justify-between text-[10px] text-slate-400">
             <span className="font-semibold">Klik periode untuk filter</span>
-            <Sparkles className="w-3 h-3 text-emerald-500 shrink-0" />
+            <Sparkles className="w-3 h-3 text-sky-500 shrink-0" />
           </div>
         </div>
 
@@ -711,21 +711,21 @@ export const ReportTable: React.FC<ReportTableProps> = ({
             <p className="text-[10px] sm:text-[11px] font-bold text-slate-400 uppercase tracking-wider truncate">Pekerjaan Hari Ini</p>
             <div className="flex items-center justify-between mt-2">
               <div className="min-w-0">
-                <h3 className="text-xl sm:text-2xl lg:text-3xl font-black text-emerald-700">
+                <h3 className="text-xl sm:text-2xl lg:text-3xl font-black text-sky-700">
                   {stats.todayCount}
                 </h3>
                 <p className="text-[10px] sm:text-[11px] text-slate-400 font-medium mt-0.5 truncate">
                   Laporan aktif hari ini
                 </p>
               </div>
-              <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-xl sm:rounded-2xl bg-emerald-50 text-emerald-600 flex items-center justify-center border border-emerald-100 shrink-0 ml-2">
+              <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-xl sm:rounded-2xl bg-sky-50 text-sky-600 flex items-center justify-center border border-sky-100 shrink-0 ml-2">
                 <Clock className="w-5 h-5 sm:w-6 sm:h-6" />
               </div>
             </div>
           </div>
           <div className="mt-3 pt-2.5 border-t border-slate-100 flex items-center justify-between text-[10px] text-slate-400">
             <span className="font-semibold">Status Harian</span>
-            <span className="font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-md border border-emerald-200/60">
+            <span className="font-bold text-sky-700 bg-sky-50 px-2 py-0.5 rounded-md border border-sky-200/60">
               {stats.todayCount > 0 ? `${stats.todayCount} Tugas Selesai` : 'Belum Ada Tugas'}
             </span>
           </div>
@@ -763,7 +763,7 @@ export const ReportTable: React.FC<ReportTableProps> = ({
           onClick={() => setIsMissingDaysModalOpen(true)}
           className={`p-3.5 sm:p-5 rounded-2xl border shadow-xs flex flex-col justify-between transition-all cursor-pointer hover:shadow-md active:scale-98 ${
             missingWorkdays.length === 0
-              ? 'bg-white border-slate-200/80 hover:border-emerald-300'
+              ? 'bg-white border-slate-200/80 hover:border-sky-300'
               : 'bg-gradient-to-br from-amber-50/90 to-amber-100/50 border-amber-200 hover:border-amber-300'
           }`}
           title="Klik untuk melihat daftar hari kerja yang belum ada laporan"
@@ -773,12 +773,12 @@ export const ReportTable: React.FC<ReportTableProps> = ({
             <div className="flex items-center justify-between mt-2">
               <div className="min-w-0">
                 <h3 className={`text-xl sm:text-2xl lg:text-3xl font-black ${
-                  missingWorkdays.length === 0 ? 'text-emerald-700' : 'text-amber-700'
+                  missingWorkdays.length === 0 ? 'text-sky-700' : 'text-amber-700'
                 }`}>
                   {missingWorkdays.length} <span className="text-xs sm:text-sm font-bold">Hari</span>
                 </h3>
                 <p className={`text-[10px] sm:text-[11px] font-bold mt-0.5 flex items-center gap-1 truncate ${
-                  missingWorkdays.length === 0 ? 'text-emerald-600' : 'text-amber-700'
+                  missingWorkdays.length === 0 ? 'text-sky-600' : 'text-amber-700'
                 }`}>
                   {missingWorkdays.length === 0 ? (
                     <>
@@ -795,7 +795,7 @@ export const ReportTable: React.FC<ReportTableProps> = ({
               </div>
               <div className={`w-10 h-10 sm:w-12 sm:h-12 rounded-xl sm:rounded-2xl flex items-center justify-center border shrink-0 ml-2 ${
                 missingWorkdays.length === 0
-                  ? 'bg-emerald-50 text-emerald-600 border-emerald-100'
+                  ? 'bg-sky-50 text-sky-600 border-sky-100'
                   : 'bg-amber-100 text-amber-800 border-amber-200 animate-pulse'
               }`}>
                 <CalendarX2 className="w-5 h-5 sm:w-6 sm:h-6" />
@@ -867,18 +867,18 @@ export const ReportTable: React.FC<ReportTableProps> = ({
                 onClick={() => onSelectCategory(cat.name)}
                 className={`flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-3.5 sm:py-2 rounded-xl text-xs font-bold transition-all shrink-0 whitespace-nowrap active:scale-95 ${
                   isSelected
-                    ? 'bg-pegadaian-700 text-white shadow-xs ring-2 ring-pegadaian-600/30'
+                    ? 'bg-brand-700 text-white shadow-xs ring-2 ring-brand-600/30'
                     : 'bg-slate-50 hover:bg-slate-100 text-slate-700 border border-slate-200/70'
                 }`}
               >
-                <Icon className={`w-3.5 h-3.5 ${isSelected ? 'text-white' : 'text-pegadaian-600'}`} />
+                <Icon className={`w-3.5 h-3.5 ${isSelected ? 'text-white' : 'text-brand-600'}`} />
                 <span>{cat.label}</span>
                 <span
                   className={`px-1.5 py-0.2 sm:px-2 sm:py-0.5 rounded-full text-[10px] font-extrabold ${
                     isSelected
                       ? 'bg-white/20 text-white'
                       : count > 0
-                      ? 'bg-emerald-100 text-emerald-800'
+                      ? 'bg-sky-100 text-sky-800'
                       : 'bg-slate-200 text-slate-500'
                   }`}
                 >
@@ -900,12 +900,12 @@ export const ReportTable: React.FC<ReportTableProps> = ({
                 <h3 className="text-sm sm:text-lg font-black text-slate-800 tracking-tight">
                   Daftar Laporan Pekerjaan
                 </h3>
-                <span className="text-[10px] sm:text-[11px] bg-emerald-50 text-emerald-800 font-extrabold px-2 py-0.5 rounded-full border border-emerald-200">
+                <span className="text-[10px] sm:text-[11px] bg-sky-50 text-sky-800 font-extrabold px-2 py-0.5 rounded-full border border-sky-200">
                   {totalItems.toLocaleString('id-ID')} Data
                 </span>
               </div>
               <p className="text-[11px] sm:text-xs text-slate-500 font-medium hidden sm:block mt-0.5">
-                Manage Service IT Desktop Support Kantor Wilayah - PT. Pegadaian
+                Manage Service IT Desktop Support Kantor Wilayah
               </p>
             </div>
 
@@ -935,14 +935,14 @@ export const ReportTable: React.FC<ReportTableProps> = ({
                 className="flex items-center gap-1.5 px-3 py-2 bg-slate-800 hover:bg-slate-900 text-white text-xs font-bold rounded-xl shadow-xs transition-all active:scale-95 border border-slate-700 cursor-pointer"
                 title="Export Laporan ke Excel"
               >
-                <FileSpreadsheet className="w-3.5 h-3.5 text-emerald-300" />
+                <FileSpreadsheet className="w-3.5 h-3.5 text-sky-300" />
                 <span>Export Excel</span>
               </button>
 
               <button
                 type="button"
                 onClick={() => onOpenAddModal()}
-                className="flex items-center gap-1.5 px-3.5 py-2 bg-gradient-to-r from-pegadaian-600 to-emerald-600 hover:from-pegadaian-700 hover:to-emerald-700 text-white font-extrabold text-xs rounded-xl shadow-xs transition-all active:scale-95 cursor-pointer"
+                className="flex items-center gap-1.5 px-3.5 py-2 bg-gradient-to-r from-brand-600 to-sky-600 hover:from-brand-700 hover:to-sky-700 text-white font-extrabold text-xs rounded-xl shadow-xs transition-all active:scale-95 cursor-pointer"
               >
                 <PlusCircle className="w-4 h-4" />
                 <span>Buat Laporan</span>
@@ -960,7 +960,7 @@ export const ReportTable: React.FC<ReportTableProps> = ({
                 placeholder="Cari user, unit, issue, solusi..."
                 value={searchTerm}
                 onChange={(e) => setSearchTerm(e.target.value)}
-                className="w-full pl-8 pr-7 py-2 bg-slate-50 rounded-xl border border-slate-200 text-xs text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-pegadaian-500 focus:bg-white transition-all font-medium"
+                className="w-full pl-8 pr-7 py-2 bg-slate-50 rounded-xl border border-slate-200 text-xs text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:bg-white transition-all font-medium"
               />
               {searchTerm && (
                 <button
@@ -1044,7 +1044,7 @@ export const ReportTable: React.FC<ReportTableProps> = ({
                 onClick={onOpenExportModal}
                 className="flex sm:hidden items-center gap-1 px-3 py-2 bg-slate-800 text-white text-xs font-bold rounded-xl shadow-xs"
               >
-                <FileSpreadsheet className="w-3.5 h-3.5 text-emerald-300" />
+                <FileSpreadsheet className="w-3.5 h-3.5 text-sky-300" />
                 <span>Export</span>
               </button>
             </div>
@@ -1055,7 +1055,7 @@ export const ReportTable: React.FC<ReportTableProps> = ({
         <div className="overflow-x-auto">
           <table className="w-full text-left text-xs align-middle border-collapse">
             <thead>
-              <tr className="bg-gradient-to-r from-slate-900 via-pegadaian-900 to-slate-900 text-white uppercase text-[11px] font-extrabold tracking-wider border-b-2 border-emerald-500/50">
+              <tr className="bg-gradient-to-r from-slate-900 via-brand-900 to-slate-900 text-white uppercase text-[11px] font-extrabold tracking-wider border-b-2 border-sky-500/50">
                 <th className="py-3.5 px-3 w-12 text-center border-r border-slate-700/60">No</th>
                 <th className="py-3.5 px-4 min-w-[90px] border-r border-slate-700/60">Hari</th>
                 <th
@@ -1104,7 +1104,7 @@ export const ReportTable: React.FC<ReportTableProps> = ({
                       <button
                         type="button"
                         onClick={() => onOpenAddModal()}
-                        className="mt-2 px-4 py-2 bg-pegadaian-600 hover:bg-pegadaian-700 text-white font-bold text-xs rounded-xl transition-all shadow-xs active:scale-95 cursor-pointer"
+                        className="mt-2 px-4 py-2 bg-brand-600 hover:bg-brand-700 text-white font-bold text-xs rounded-xl transition-all shadow-xs active:scale-95 cursor-pointer"
                       >
                         + Buat Laporan Sekarang
                       </button>
@@ -1123,7 +1123,7 @@ export const ReportTable: React.FC<ReportTableProps> = ({
                     <tr 
                       key={item.id || index}
                       onClick={() => onViewDetail(item)}
-                      className={`transition-colors group cursor-pointer border-b border-slate-100 hover:bg-emerald-50/40 ${
+                      className={`transition-colors group cursor-pointer border-b border-slate-100 hover:bg-sky-50/40 ${
                         isEven ? 'bg-slate-50/40' : 'bg-white'
                       }`}
                     >
@@ -1160,7 +1160,7 @@ export const ReportTable: React.FC<ReportTableProps> = ({
                       {/* Kategori (Only shown when viewing 'Semua') */}
                       {selectedCategory === 'Semua' && (
                         <td className="py-3.5 px-3 text-center border-r border-slate-100 whitespace-nowrap">
-                          <span className="inline-flex items-center px-2 py-0.5 rounded-md text-[11px] font-bold bg-emerald-50 text-emerald-800 border border-emerald-200">
+                          <span className="inline-flex items-center px-2 py-0.5 rounded-md text-[11px] font-bold bg-sky-50 text-sky-800 border border-sky-200">
                             {item.category}
                           </span>
                         </td>
@@ -1209,14 +1209,14 @@ export const ReportTable: React.FC<ReportTableProps> = ({
                         <div className="flex items-center justify-center gap-1">
                           <button
                             onClick={() => onViewDetail(item)}
-                            className="p-1.5 rounded-lg text-slate-400 hover:text-pegadaian-700 hover:bg-pegadaian-50 transition-all"
+                            className="p-1.5 rounded-lg text-slate-400 hover:text-brand-700 hover:bg-brand-50 transition-all"
                             title="Lihat Detail"
                           >
                             <Eye className="w-3.5 h-3.5" />
                           </button>
                           <button
                             onClick={() => onEdit(item)}
-                            className="p-1.5 rounded-lg text-slate-400 hover:text-emerald-700 hover:bg-emerald-50 transition-all"
+                            className="p-1.5 rounded-lg text-slate-400 hover:text-sky-700 hover:bg-sky-50 transition-all"
                             title="Edit Laporan"
                           >
                             <Edit3 className="w-3.5 h-3.5" />
@@ -1248,7 +1248,7 @@ export const ReportTable: React.FC<ReportTableProps> = ({
                 <select
                   value={itemsPerPage}
                   onChange={(e) => setItemsPerPage(Number(e.target.value))}
-                  className="px-2 py-1 bg-white rounded-lg border border-slate-300 font-bold text-slate-800 focus:outline-none focus:ring-2 focus:ring-pegadaian-500 cursor-pointer text-xs"
+                  className="px-2 py-1 bg-white rounded-lg border border-slate-300 font-bold text-slate-800 focus:outline-none focus:ring-2 focus:ring-brand-500 cursor-pointer text-xs"
                 >
                   <option value={10}>10</option>
                   <option value={25}>25</option>
@@ -1261,7 +1261,7 @@ export const ReportTable: React.FC<ReportTableProps> = ({
               <div className="text-slate-500 text-[11px] sm:text-xs">
                 <strong className="text-slate-800">{totalItems > 0 ? startIndex + 1 : 0}</strong>-
                 <strong className="text-slate-800">{endIndex}</strong> dari{' '}
-                <strong className="text-pegadaian-800">{totalItems.toLocaleString('id-ID')}</strong> Data
+                <strong className="text-brand-800">{totalItems.toLocaleString('id-ID')}</strong> Data
               </div>
             </div>
 
@@ -1303,7 +1303,7 @@ export const ReportTable: React.FC<ReportTableProps> = ({
                       onClick={() => setCurrentPage(pageNum)}
                       className={`min-w-[28px] sm:min-w-[30px] h-7 px-1.5 sm:px-2 rounded-lg font-extrabold text-xs transition-all ${
                         isActive
-                          ? 'bg-pegadaian-700 text-white shadow-xs'
+                          ? 'bg-brand-700 text-white shadow-xs'
                           : 'bg-white border border-slate-200 text-slate-700 hover:bg-slate-100'
                       }`}
                     >
@@ -1452,12 +1452,12 @@ export const ReportTable: React.FC<ReportTableProps> = ({
               {/* Status Banner */}
               <div className={`p-3.5 rounded-2xl border flex items-center justify-between text-xs ${
                 missingWorkdays.length === 0
-                  ? 'bg-emerald-50 text-emerald-900 border-emerald-200'
+                  ? 'bg-sky-50 text-sky-900 border-sky-200'
                   : 'bg-amber-50 text-amber-900 border-amber-200'
               }`}>
                 <div className="flex items-center gap-2">
                   {missingWorkdays.length === 0 ? (
-                    <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
+                    <CheckCircle2 className="w-4 h-4 text-sky-600 shrink-0" />
                   ) : (
                     <AlertTriangle className="w-4 h-4 text-amber-600 shrink-0" />
                   )}
@@ -1497,7 +1497,7 @@ export const ReportTable: React.FC<ReportTableProps> = ({
                           setIsMissingDaysModalOpen(false);
                           onOpenAddModal(item.date);
                         }}
-                        className="px-3 py-1.5 bg-emerald-600 hover:bg-emerald-700 active:scale-95 text-white font-extrabold text-xs rounded-xl shadow-2xs transition-all flex items-center gap-1 shrink-0 cursor-pointer"
+                        className="px-3 py-1.5 bg-sky-600 hover:bg-sky-700 active:scale-95 text-white font-extrabold text-xs rounded-xl shadow-2xs transition-all flex items-center gap-1 shrink-0 cursor-pointer"
                         title={`Buat laporan untuk tanggal ${item.formattedDate}`}
                       >
                         <PlusCircle className="w-3.5 h-3.5" />
@@ -1507,12 +1507,12 @@ export const ReportTable: React.FC<ReportTableProps> = ({
                   ))}
                 </div>
               ) : (
-                <div className="py-8 text-center space-y-2 bg-emerald-50/50 rounded-2xl border border-emerald-100">
-                  <div className="w-12 h-12 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto">
+                <div className="py-8 text-center space-y-2 bg-sky-50/50 rounded-2xl border border-sky-100">
+                  <div className="w-12 h-12 rounded-full bg-sky-100 text-sky-600 flex items-center justify-center mx-auto">
                     <CheckCircle2 className="w-6 h-6" />
                   </div>
-                  <h4 className="text-sm font-extrabold text-emerald-900">Laporan Anda Sudah Lengkap</h4>
-                  <p className="text-xs text-emerald-700 max-w-xs mx-auto">
+                  <h4 className="text-sm font-extrabold text-sky-900">Laporan Anda Sudah Lengkap</h4>
+                  <p className="text-xs text-sky-700 max-w-xs mx-auto">
                     Tidak ada hari kerja (Senin - Jumat) yang terlewat pada siklus ini. Kerja bagus!
                   </p>
                 </div>

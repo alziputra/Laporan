@@ -74,7 +74,7 @@ export const AdminAnalyticsMatrix: React.FC<AdminAnalyticsMatrixProps> = ({
         <div className="p-4 sm:p-5 border-b border-slate-200/80 bg-slate-50/50 flex flex-col md:flex-row md:items-center justify-between gap-3">
           <div>
             <h4 className="text-sm font-extrabold text-slate-900 flex items-center gap-2">
-              <BarChart3 className="w-4 h-4 text-pegadaian-700" />
+              <BarChart3 className="w-4 h-4 text-brand-700" />
               Matriks Monitoring Pengerjaan Seluruh Kanwil per Kategori
             </h4>
             <p className="text-xs text-slate-400 font-medium mt-0.5">
@@ -92,7 +92,7 @@ export const AdminAnalyticsMatrix: React.FC<AdminAnalyticsMatrixProps> = ({
                 placeholder="Cari kanwil..."
                 value={matrixSearchQuery}
                 onChange={(e) => setMatrixSearchQuery(e.target.value)}
-                className="w-full pl-8 pr-3 py-1.5 bg-white rounded-xl border border-slate-200 text-xs text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-1 focus:ring-emerald-500"
+                className="w-full pl-8 pr-3 py-1.5 bg-white rounded-xl border border-slate-200 text-xs text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-1 focus:ring-sky-500"
               />
             </div>
 
@@ -101,7 +101,7 @@ export const AdminAnalyticsMatrix: React.FC<AdminAnalyticsMatrixProps> = ({
               onChange={(e) =>
                 setMatrixSortField(e.target.value as MatrixSortField)
               }
-              className="px-2.5 py-1.5 bg-white rounded-xl border border-slate-200 text-xs font-semibold text-slate-700 focus:outline-none focus:ring-1 focus:ring-emerald-500"
+              className="px-2.5 py-1.5 bg-white rounded-xl border border-slate-200 text-xs font-semibold text-slate-700 focus:outline-none focus:ring-1 focus:ring-sky-500"
             >
               <option value="total">Urutkan: Total Laporan</option>
               <option value="hardware">Urutkan: Hardware</option>
@@ -130,7 +130,7 @@ export const AdminAnalyticsMatrix: React.FC<AdminAnalyticsMatrixProps> = ({
         <div className="overflow-x-auto">
           <table className="w-full text-left text-xs align-middle border-collapse">
             <thead>
-              <tr className="bg-gradient-to-r from-slate-900 via-slate-800 to-slate-900 text-white uppercase text-[10px] font-extrabold tracking-wider border-b-2 border-emerald-500/60">
+              <tr className="bg-gradient-to-r from-slate-900 via-slate-800 to-slate-900 text-white uppercase text-[10px] font-extrabold tracking-wider border-b-2 border-sky-500/60">
                 <th className="py-3 px-3 w-10 text-center border-r border-slate-700/60">
                   No
                 </th>
@@ -143,7 +143,7 @@ export const AdminAnalyticsMatrix: React.FC<AdminAnalyticsMatrixProps> = ({
                 >
                   PIC
                 </th>
-                <th className="py-3 px-3 min-w-[90px] text-center border-r border-slate-700/60 bg-emerald-950/60 text-emerald-300">
+                <th className="py-3 px-3 min-w-[90px] text-center border-r border-slate-700/60 bg-sky-950/60 text-sky-300">
                   Total Laporan
                 </th>
                 <th className="py-3 px-2.5 min-w-[85px] text-center border-r border-slate-700/60">
@@ -212,7 +212,7 @@ export const AdminAnalyticsMatrix: React.FC<AdminAnalyticsMatrixProps> = ({
                       </td>
 
                       {/* Total Laporan Column (Clickable to Drill Down All) */}
-                      <td className="py-3 px-3 text-center border-r border-slate-100 bg-emerald-50/30">
+                      <td className="py-3 px-3 text-center border-r border-slate-100 bg-sky-50/30">
                         <button
                           type="button"
                           onClick={() =>
@@ -223,7 +223,7 @@ export const AdminAnalyticsMatrix: React.FC<AdminAnalyticsMatrixProps> = ({
                           }
                           className={`inline-flex items-center justify-center px-2.5 py-1 rounded-xl text-xs font-black transition-all cursor-pointer ${
                             item.total > 0
-                              ? "bg-emerald-600 hover:bg-emerald-700 text-white shadow-2xs hover:scale-105"
+                              ? "bg-sky-600 hover:bg-sky-700 text-white shadow-2xs hover:scale-105"
                               : "bg-slate-100 text-slate-400"
                           }`}
                           title={`Buka semua ${item.total} laporan dari ${item.kanwilName}`}
@@ -392,7 +392,7 @@ export const AdminAnalyticsMatrix: React.FC<AdminAnalyticsMatrixProps> = ({
                           <span
                             className={`inline-flex items-center px-2 py-0.5 rounded-md text-[11px] font-extrabold ${
                               item.avgMinutes <= 15
-                                ? "bg-emerald-50 text-emerald-800 border border-emerald-200"
+                                ? "bg-sky-50 text-sky-800 border border-sky-200"
                                 : item.avgMinutes <= 30
                                   ? "bg-teal-50 text-teal-800 border border-teal-200"
                                   : "bg-amber-50 text-amber-800 border border-amber-200"
@@ -415,7 +415,7 @@ export const AdminAnalyticsMatrix: React.FC<AdminAnalyticsMatrixProps> = ({
                               "Semua",
                             )
                           }
-                          className="p-1.5 rounded-lg text-emerald-700 bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 transition-all cursor-pointer inline-flex items-center justify-center"
+                          className="p-1.5 rounded-lg text-sky-700 bg-sky-50 hover:bg-sky-100 border border-sky-200 transition-all cursor-pointer inline-flex items-center justify-center"
                           title={`Buka Laporan ${item.kanwilName}`}
                         >
                           <ArrowUpRight className="w-3.5 h-3.5" />
@@ -429,17 +429,17 @@ export const AdminAnalyticsMatrix: React.FC<AdminAnalyticsMatrixProps> = ({
 
             {/* Matrix Total Footer */}
             <tfoot>
-              <tr className="bg-slate-900 text-white font-black text-xs border-t-2 border-emerald-500">
+              <tr className="bg-slate-900 text-white font-black text-xs border-t-2 border-sky-500">
                 <td
                   colSpan={2}
-                  className="py-3.5 px-4 text-right uppercase tracking-wider text-emerald-400"
+                  className="py-3.5 px-4 text-right uppercase tracking-wider text-sky-400"
                 >
                   Total Nasional :
                 </td>
                 <td className="py-3.5 px-2 text-center text-purple-300">
                   {matrixSummary.officersCount}
                 </td>
-                <td className="py-3.5 px-3 text-center text-emerald-300 text-sm">
+                <td className="py-3.5 px-3 text-center text-sky-300 text-sm">
                   {matrixSummary.total}
                 </td>
                 <td className="py-3.5 px-2.5 text-center text-blue-300">
@@ -472,7 +472,7 @@ export const AdminAnalyticsMatrix: React.FC<AdminAnalyticsMatrixProps> = ({
                     onClick={() =>
                       handleDrillDownFromAnalytics("Semua", "Semua")
                     }
-                    className="px-2 py-1 bg-emerald-600 hover:bg-emerald-500 text-white rounded-lg text-[10px] font-bold cursor-pointer"
+                    className="px-2 py-1 bg-sky-600 hover:bg-sky-500 text-white rounded-lg text-[10px] font-bold cursor-pointer"
                     title="Lihat Semua di Tab Laporan"
                   >
                     Semua

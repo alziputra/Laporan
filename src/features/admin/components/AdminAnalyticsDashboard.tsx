@@ -121,13 +121,13 @@ export const AdminAnalyticsDashboard: React.FC<AdminAnalyticsDashboardProps> = (
           <div className="bg-white rounded-3xl border border-slate-200/80 shadow-xs p-4 sm:p-5 space-y-4">
             <div className="flex flex-col md:flex-row md:items-center justify-between gap-3 pb-3 border-b border-slate-100">
               <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-2xl bg-gradient-to-br from-pegadaian-700 to-emerald-600 text-white flex items-center justify-center shadow-xs">
+                <div className="w-10 h-10 rounded-2xl bg-gradient-to-br from-brand-700 to-sky-600 text-white flex items-center justify-center shadow-xs">
                   <Activity className="w-5 h-5" />
                 </div>
                 <div>
                   <h3 className="text-base font-extrabold text-slate-900 flex items-center gap-2">
                     Executive Monitoring & Analisis Kategori Kanwil
-                    <span className="text-[11px] font-bold bg-emerald-50 text-emerald-700 px-2.5 py-0.5 rounded-full border border-emerald-200">
+                    <span className="text-[11px] font-bold bg-sky-50 text-sky-700 px-2.5 py-0.5 rounded-full border border-sky-200">
                       12 Kanwil
                     </span>
                   </h3>
@@ -186,14 +186,14 @@ export const AdminAnalyticsDashboard: React.FC<AdminAnalyticsDashboardProps> = (
                 onClick={() => handleAnalyticsPreset("cycle13")}
                 className={`px-3.5 py-1.5 rounded-xl text-xs font-bold transition-all cursor-pointer flex items-center gap-1.5 ${
                   analyticsActivePreset === "cycle13"
-                    ? "bg-emerald-700 text-white shadow-xs ring-2 ring-emerald-400/30"
-                    : "bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200"
+                    ? "bg-sky-700 text-white shadow-xs ring-2 ring-sky-400/30"
+                    : "bg-sky-50 hover:bg-sky-100 text-sky-800 border border-sky-200"
                 }`}
               >
-                <Sparkles className="w-3.5 h-3.5 text-emerald-400" />
+                <Sparkles className="w-3.5 h-3.5 text-sky-400" />
                 <span>13 Lalu - 12 Ini</span>
                 <span
-                  className={`text-[10px] px-1.5 py-0.2 rounded-md font-mono ${analyticsActivePreset === "cycle13" ? "bg-white/20 text-white" : "bg-emerald-200/70 text-emerald-900"}`}
+                  className={`text-[10px] px-1.5 py-0.2 rounded-md font-mono ${analyticsActivePreset === "cycle13" ? "bg-white/20 text-white" : "bg-sky-200/70 text-sky-900"}`}
                 >
                   {adminCycleData.c1Count}
                 </span>
@@ -278,7 +278,7 @@ export const AdminAnalyticsDashboard: React.FC<AdminAnalyticsDashboardProps> = (
                     setAnalyticsStartDate(e.target.value);
                     setAnalyticsActivePreset("custom");
                   }}
-                  className="px-2 py-1 bg-white rounded-lg border border-slate-200 text-xs font-semibold text-slate-700 focus:outline-none focus:ring-1 focus:ring-emerald-500"
+                  className="px-2 py-1 bg-white rounded-lg border border-slate-200 text-xs font-semibold text-slate-700 focus:outline-none focus:ring-1 focus:ring-sky-500"
                 />
                 <span className="text-[11px] font-bold text-slate-500">
                   s/d
@@ -290,7 +290,7 @@ export const AdminAnalyticsDashboard: React.FC<AdminAnalyticsDashboardProps> = (
                     setAnalyticsEndDate(e.target.value);
                     setAnalyticsActivePreset("custom");
                   }}
-                  className="px-2 py-1 bg-white rounded-lg border border-slate-200 text-xs font-semibold text-slate-700 focus:outline-none focus:ring-1 focus:ring-emerald-500"
+                  className="px-2 py-1 bg-white rounded-lg border border-slate-200 text-xs font-semibold text-slate-700 focus:outline-none focus:ring-1 focus:ring-sky-500"
                 />
                 {(analyticsStartDate || analyticsEndDate) && (
                   <button
@@ -312,9 +312,9 @@ export const AdminAnalyticsDashboard: React.FC<AdminAnalyticsDashboardProps> = (
               <select
                 value={analyticsSelectedKanwil}
                 onChange={(e) => setAnalyticsSelectedKanwil(e.target.value)}
-                className={`px-3 py-1.5 bg-white rounded-xl border text-xs font-bold transition-all focus:outline-none focus:ring-2 focus:ring-pegadaian-500 cursor-pointer ${
+                className={`px-3 py-1.5 bg-white rounded-xl border text-xs font-bold transition-all focus:outline-none focus:ring-2 focus:ring-brand-500 cursor-pointer ${
                   analyticsSelectedKanwil !== "Semua"
-                    ? "border-emerald-400 bg-emerald-50 text-emerald-900 ring-1 ring-emerald-300/50"
+                    ? "border-sky-400 bg-sky-50 text-sky-900 ring-1 ring-sky-300/50"
                     : "border-slate-200 text-slate-700"
                 }`}
               >
@@ -330,9 +330,9 @@ export const AdminAnalyticsDashboard: React.FC<AdminAnalyticsDashboardProps> = (
               <select
                 value={analyticsSelectedCategory}
                 onChange={(e) => setAnalyticsSelectedCategory(e.target.value)}
-                className={`px-3 py-1.5 bg-white rounded-xl border text-xs font-bold transition-all focus:outline-none focus:ring-2 focus:ring-pegadaian-500 cursor-pointer ${
+                className={`px-3 py-1.5 bg-white rounded-xl border text-xs font-bold transition-all focus:outline-none focus:ring-2 focus:ring-brand-500 cursor-pointer ${
                   analyticsSelectedCategory !== "Semua"
-                    ? "border-emerald-400 bg-emerald-50 text-emerald-900 ring-1 ring-emerald-300/50"
+                    ? "border-sky-400 bg-sky-50 text-sky-900 ring-1 ring-sky-300/50"
                     : "border-slate-200 text-slate-700"
                 }`}
               >
@@ -346,7 +346,7 @@ export const AdminAnalyticsDashboard: React.FC<AdminAnalyticsDashboardProps> = (
 
               <div className="ml-auto text-xs text-slate-500 font-semibold">
                 Terfilter:{" "}
-                <strong className="text-emerald-700 font-black">
+                <strong className="text-sky-700 font-black">
                   {analyticsFilteredReports.length}
                 </strong>{" "}
                 dari {allReports.length} Laporan
@@ -362,7 +362,7 @@ export const AdminAnalyticsDashboard: React.FC<AdminAnalyticsDashboardProps> = (
                 <span className="text-[10px] sm:text-xs font-bold text-slate-400 uppercase tracking-wider">
                   Total Laporan
                 </span>
-                <div className="w-8 h-8 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center">
+                <div className="w-8 h-8 rounded-xl bg-sky-50 text-sky-700 flex items-center justify-center">
                   <FileSpreadsheet className="w-4 h-4" />
                 </div>
               </div>
@@ -370,7 +370,7 @@ export const AdminAnalyticsDashboard: React.FC<AdminAnalyticsDashboardProps> = (
                 <h3 className="text-2xl sm:text-3xl font-black text-slate-900">
                   {analyticsFilteredReports.length}
                 </h3>
-                <p className="text-[11px] text-emerald-600 font-semibold truncate mt-0.5">
+                <p className="text-[11px] text-sky-600 font-semibold truncate mt-0.5">
                   {analyticsActivePreset === "cycle13"
                     ? "Siklus 13 Lalu"
                     : analyticsActivePreset === "cycle13_next"
@@ -387,30 +387,30 @@ export const AdminAnalyticsDashboard: React.FC<AdminAnalyticsDashboardProps> = (
             </div>
 
             {/* Card 2: Siklus Cut-Off 13 (Dual Sub-boxes) */}
-            <div className="bg-white p-4 rounded-2xl border border-emerald-200/80 shadow-xs flex flex-col justify-between bg-gradient-to-br from-white to-emerald-50/30">
+            <div className="bg-white p-4 rounded-2xl border border-sky-200/80 shadow-xs flex flex-col justify-between bg-gradient-to-br from-white to-sky-50/30">
               <div className="flex items-center justify-between">
-                <span className="text-[10px] sm:text-xs font-bold text-emerald-800 uppercase tracking-wider flex items-center gap-1">
-                  <Sparkles className="w-3.5 h-3.5 text-emerald-600" />
+                <span className="text-[10px] sm:text-xs font-bold text-sky-800 uppercase tracking-wider flex items-center gap-1">
+                  <Sparkles className="w-3.5 h-3.5 text-sky-600" />
                   Siklus 13 Cut-Off
                 </span>
               </div>
-              <div className="grid grid-cols-2 gap-2 mt-2 pt-1 border-t border-emerald-100">
+              <div className="grid grid-cols-2 gap-2 mt-2 pt-1 border-t border-sky-100">
                 <button
                   type="button"
                   onClick={() => handleAnalyticsPreset("cycle13")}
-                  className="text-left p-1 rounded-lg hover:bg-emerald-100/60 transition-all cursor-pointer"
+                  className="text-left p-1 rounded-lg hover:bg-sky-100/60 transition-all cursor-pointer"
                 >
-                  <p className="text-[9px] font-bold text-emerald-700 leading-tight">
+                  <p className="text-[9px] font-bold text-sky-700 leading-tight">
                     13 Lalu-12 Ini
                   </p>
-                  <p className="text-base sm:text-lg font-black text-emerald-900">
+                  <p className="text-base sm:text-lg font-black text-sky-900">
                     {adminCycleData.c1Count}
                   </p>
                 </button>
                 <button
                   type="button"
                   onClick={() => handleAnalyticsPreset("cycle13_next")}
-                  className="text-left p-1 rounded-lg hover:bg-teal-100/60 transition-all cursor-pointer border-l border-emerald-200/60 pl-2"
+                  className="text-left p-1 rounded-lg hover:bg-teal-100/60 transition-all cursor-pointer border-l border-sky-200/60 pl-2"
                 >
                   <p className="text-[9px] font-bold text-teal-700 leading-tight">
                     13 Ini-12 Dpn
@@ -592,7 +592,7 @@ export const AdminAnalyticsDashboard: React.FC<AdminAnalyticsDashboardProps> = (
             <section className="bg-white p-5 rounded-3xl border border-slate-200/80 shadow-xs">
               <div className="flex items-start justify-between gap-3">
                 <div className="flex items-center gap-3">
-                  <div className="p-2.5 rounded-2xl bg-emerald-50 text-emerald-700 border border-emerald-100">
+                  <div className="p-2.5 rounded-2xl bg-sky-50 text-sky-700 border border-sky-100">
                     <Building2 className="w-5 h-5" />
                   </div>
                   <div>
@@ -633,7 +633,7 @@ export const AdminAnalyticsDashboard: React.FC<AdminAnalyticsDashboardProps> = (
                         onClick={() =>
                           handleDrillDownFromAnalytics(item.kanwilName)
                         }
-                        className="group w-full text-left rounded-xl px-2 py-1.5 -mx-2 hover:bg-emerald-50/70 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 disabled:cursor-not-allowed disabled:hover:bg-transparent"
+                        className="group w-full text-left rounded-xl px-2 py-1.5 -mx-2 hover:bg-sky-50/70 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-500 disabled:cursor-not-allowed disabled:hover:bg-transparent"
                         title={
                           KANWIL_LIST.some(
                             (kanwil) => kanwil === item.kanwilName,
@@ -643,8 +643,8 @@ export const AdminAnalyticsDashboard: React.FC<AdminAnalyticsDashboardProps> = (
                         }
                       >
                         <div className="mb-1.5 flex items-center justify-between gap-3">
-                          <span className="min-w-0 flex items-center gap-2 text-xs font-bold text-slate-700 group-hover:text-emerald-800">
-                            <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-slate-100 text-[10px] font-black text-slate-500 group-hover:bg-emerald-100 group-hover:text-emerald-800">
+                          <span className="min-w-0 flex items-center gap-2 text-xs font-bold text-slate-700 group-hover:text-sky-800">
+                            <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-slate-100 text-[10px] font-black text-slate-500 group-hover:bg-sky-100 group-hover:text-sky-800">
                               {index + 1}
                             </span>
                             <span className="truncate">{item.kanwilName}</span>
@@ -658,7 +658,7 @@ export const AdminAnalyticsDashboard: React.FC<AdminAnalyticsDashboardProps> = (
                         </div>
                         <div className="ml-7 h-2 overflow-hidden rounded-full bg-slate-100">
                           <div
-                            className="h-full rounded-full bg-gradient-to-r from-emerald-600 to-teal-400 transition-all duration-500"
+                            className="h-full rounded-full bg-gradient-to-r from-sky-600 to-teal-400 transition-all duration-500"
                             style={{
                               width: `${Math.round((item.total / maxCount) * 100)}%`,
                             }}
@@ -746,7 +746,7 @@ export const AdminAnalyticsDashboard: React.FC<AdminAnalyticsDashboardProps> = (
             {/* Top Categories */}
             <div className="bg-white p-5 rounded-3xl border border-slate-200/80 shadow-xs space-y-3">
               <div className="flex items-center gap-2">
-                <div className="p-2 rounded-xl bg-emerald-50 text-emerald-700">
+                <div className="p-2 rounded-xl bg-sky-50 text-sky-700">
                   <BarChart3 className="w-5 h-5" />
                 </div>
                 <div>
@@ -779,7 +779,7 @@ export const AdminAnalyticsDashboard: React.FC<AdminAnalyticsDashboardProps> = (
                           cat.name,
                         )
                       }
-                      className="space-y-1 p-1.5 -mx-1.5 rounded-xl hover:bg-emerald-50/50 cursor-pointer transition-all"
+                      className="space-y-1 p-1.5 -mx-1.5 rounded-xl hover:bg-sky-50/50 cursor-pointer transition-all"
                       title={`Klik untuk filter laporan kategori ${cat.label}`}
                     >
                       <div className="flex items-center justify-between text-xs">
@@ -792,7 +792,7 @@ export const AdminAnalyticsDashboard: React.FC<AdminAnalyticsDashboardProps> = (
                       </div>
                       <div className="w-full h-2 bg-slate-100 rounded-full overflow-hidden">
                         <div
-                          className="h-full bg-gradient-to-r from-pegadaian-600 to-emerald-500 rounded-full transition-all"
+                          className="h-full bg-gradient-to-r from-brand-600 to-sky-500 rounded-full transition-all"
                           style={{ width: `${pct}%` }}
                         />
                       </div>
@@ -819,16 +819,16 @@ export const AdminAnalyticsDashboard: React.FC<AdminAnalyticsDashboardProps> = (
               </div>
 
               <div className="space-y-3 pt-2">
-                <div className="p-3 bg-emerald-50/80 rounded-2xl border border-emerald-200 flex items-center justify-between">
+                <div className="p-3 bg-sky-50/80 rounded-2xl border border-sky-200 flex items-center justify-between">
                   <div>
-                    <span className="text-xs font-extrabold text-emerald-900">
+                    <span className="text-xs font-extrabold text-sky-900">
                       ⚡ Super Cepat (&lt; 5 Menit)
                     </span>
-                    <p className="text-[11px] text-emerald-700">
+                    <p className="text-[11px] text-sky-700">
                       Resolusi langsung
                     </p>
                   </div>
-                  <span className="text-base font-black text-emerald-800">
+                  <span className="text-base font-black text-sky-800">
                     {
                       analyticsFilteredReports.filter((r) => {
                         if (!r.waktuMulai || !r.waktuSelesai) return false;
@@ -956,7 +956,7 @@ export const AdminAnalyticsDashboard: React.FC<AdminAnalyticsDashboardProps> = (
                         <span
                           className={`font-extrabold px-2 py-0.5 rounded-lg border shrink-0 ${
                             u.ticketCount > 0
-                              ? "text-emerald-700 bg-emerald-50 border-emerald-200"
+                              ? "text-sky-700 bg-sky-50 border-sky-200"
                               : "text-slate-400 bg-slate-50 border-slate-200"
                           }`}
                         >

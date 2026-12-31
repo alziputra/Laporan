@@ -6,18 +6,18 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        pegadaian: {
-          50: '#f0f9f1',
-          100: '#dcf2df',
-          200: '#bce4c3',
-          300: '#90cf9c',
-          400: '#5fb36f',
-          500: '#38964b',
-          600: '#2a783a', // Main Pegadaian Green #2A783A / #2E7D32
-          700: '#236030',
-          800: '#1f4d29',
-          900: '#1a4023',
-          dark: '#1e3a24',
+        brand: {
+          50: '#eff6ff',
+          100: '#dbeafe',
+          200: '#bfdbfe',
+          300: '#93c5fd',
+          400: '#60a5fa',
+          500: '#3b82f6',
+          600: '#2563eb',
+          700: '#1d4ed8',
+          800: '#1e3a8a',
+          900: '#172554',
+          dark: '#0f172a',
         },
       },
     },

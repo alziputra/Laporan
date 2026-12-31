@@ -10,8 +10,8 @@ const jakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: 'MS Kanwil - Sistem Pelaporan Pekerjaan Harian',
-  description: 'Aplikasi pelaporan harian troubleshoot hardware, software, jaringan, dan layanan IT Kanwil Pegadaian.',
+  title: 'IT Support - Sistem Pelaporan Pekerjaan Harian',
+  description: 'Aplikasi pelaporan harian troubleshoot hardware, software, jaringan, dan layanan IT.',
   icons: {
     icon: "/logo.png",
     shortcut: "/logo.png",

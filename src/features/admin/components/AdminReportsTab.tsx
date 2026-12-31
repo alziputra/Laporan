@@ -142,13 +142,13 @@ export const AdminReportsTab: React.FC<AdminReportsTabProps> = ({
                 <h3 className="text-xl sm:text-2xl font-black text-slate-800 mt-0.5 sm:mt-1">
                   {reportStats.total}
                 </h3>
-                <p className="text-[10px] sm:text-[11px] text-emerald-600 font-bold mt-0.5 truncate">
+                <p className="text-[10px] sm:text-[11px] text-sky-600 font-bold mt-0.5 truncate">
                   {selectedReportUser !== "Semua"
                     ? selectedReportUser
                     : "Semua Petugas"}
                 </p>
               </div>
-              <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center border border-emerald-100 shrink-0 ml-1">
+              <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-sky-50 text-sky-700 flex items-center justify-center border border-sky-100 shrink-0 ml-1">
                 <FileSpreadsheet className="w-4 h-4 sm:w-5 sm:h-5" />
               </div>
             </div>
@@ -159,14 +159,14 @@ export const AdminReportsTab: React.FC<AdminReportsTabProps> = ({
                 <p className="text-[10px] sm:text-xs font-bold text-slate-400 uppercase tracking-wider truncate">
                   Hari Ini
                 </p>
-                <h3 className="text-xl sm:text-2xl font-black text-emerald-700 mt-0.5 sm:mt-1">
+                <h3 className="text-xl sm:text-2xl font-black text-sky-700 mt-0.5 sm:mt-1">
                   {reportStats.todayCount}
                 </h3>
                 <p className="text-[10px] sm:text-[11px] text-slate-400 font-medium mt-0.5 truncate">
                   Laporan aktif
                 </p>
               </div>
-              <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center border border-emerald-100 shrink-0 ml-1">
+              <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-sky-50 text-sky-600 flex items-center justify-center border border-sky-100 shrink-0 ml-1">
                 <Clock className="w-4 h-4 sm:w-5 sm:h-5" />
               </div>
             </div>
@@ -236,30 +236,30 @@ export const AdminReportsTab: React.FC<AdminReportsTabProps> = ({
             </div>
 
             {/* Card 6: Siklus Cut-Off 13 */}
-            <div className="bg-white p-3 rounded-2xl border border-emerald-200/80 shadow-xs flex flex-col justify-between bg-gradient-to-br from-white to-emerald-50/30">
+            <div className="bg-white p-3 rounded-2xl border border-sky-200/80 shadow-xs flex flex-col justify-between bg-gradient-to-br from-white to-sky-50/30">
               <div className="flex items-center justify-between">
-                <span className="text-[9px] font-bold text-emerald-800 uppercase tracking-wider flex items-center gap-1">
-                  <Sparkles className="w-3 h-3 text-emerald-600" />
+                <span className="text-[9px] font-bold text-sky-800 uppercase tracking-wider flex items-center gap-1">
+                  <Sparkles className="w-3 h-3 text-sky-600" />
                   Cut-Off 13
                 </span>
               </div>
-              <div className="grid grid-cols-2 gap-1 mt-1 pt-1 border-t border-emerald-100 text-center">
+              <div className="grid grid-cols-2 gap-1 mt-1 pt-1 border-t border-sky-100 text-center">
                 <button
                   type="button"
                   onClick={() => handleReportPreset("cycle13")}
-                  className="p-0.5 rounded hover:bg-emerald-100/60 transition-all cursor-pointer text-left"
+                  className="p-0.5 rounded hover:bg-sky-100/60 transition-all cursor-pointer text-left"
                 >
-                  <p className="text-[8px] font-bold text-emerald-700 leading-tight">
+                  <p className="text-[8px] font-bold text-sky-700 leading-tight">
                     13 Lalu
                   </p>
-                  <p className="text-xs font-black text-emerald-900">
+                  <p className="text-xs font-black text-sky-900">
                     {adminCycleData.c1Count}
                   </p>
                 </button>
                 <button
                   type="button"
                   onClick={() => handleReportPreset("cycle13_next")}
-                  className="p-0.5 rounded hover:bg-teal-100/60 transition-all cursor-pointer border-l border-emerald-200/60 pl-1 text-left"
+                  className="p-0.5 rounded hover:bg-teal-100/60 transition-all cursor-pointer border-l border-sky-200/60 pl-1 text-left"
                 >
                   <p className="text-[8px] font-bold text-teal-700 leading-tight">
                     13 Ini
@@ -285,7 +285,7 @@ export const AdminReportsTab: React.FC<AdminReportsTabProps> = ({
                     placeholder="Cari unit kerja, pemohon, masalah, solusi, PIC..."
                     value={searchReportQuery}
                     onChange={(e) => setSearchReportQuery(e.target.value)}
-                    className="w-full pl-8 pr-7 py-2 bg-white rounded-xl border border-slate-200 text-xs text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-pegadaian-500 font-medium"
+                    className="w-full pl-8 pr-7 py-2 bg-white rounded-xl border border-slate-200 text-xs text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-brand-500 font-medium"
                   />
                   {searchReportQuery && (
                     <button
@@ -301,9 +301,9 @@ export const AdminReportsTab: React.FC<AdminReportsTabProps> = ({
                 <select
                   value={selectedReportUser}
                   onChange={(e) => handleUserFilterChange(e.target.value)}
-                  className={`px-3 py-2 bg-white rounded-xl border text-xs font-bold transition-all focus:outline-none focus:ring-2 focus:ring-pegadaian-500 cursor-pointer ${
+                  className={`px-3 py-2 bg-white rounded-xl border text-xs font-bold transition-all focus:outline-none focus:ring-2 focus:ring-brand-500 cursor-pointer ${
                     selectedReportUser !== "Semua"
-                      ? "border-emerald-400 bg-emerald-50 text-emerald-900 ring-1 ring-emerald-300/50"
+                      ? "border-sky-400 bg-sky-50 text-sky-900 ring-1 ring-sky-300/50"
                       : "border-slate-200 text-slate-700"
                   }`}
                 >
@@ -321,9 +321,9 @@ export const AdminReportsTab: React.FC<AdminReportsTabProps> = ({
                 <select
                   value={selectedReportKanwil}
                   onChange={(e) => handleKanwilFilterChange(e.target.value)}
-                  className={`px-3 py-2 bg-white rounded-xl border text-xs font-bold transition-all focus:outline-none focus:ring-2 focus:ring-pegadaian-500 cursor-pointer ${
+                  className={`px-3 py-2 bg-white rounded-xl border text-xs font-bold transition-all focus:outline-none focus:ring-2 focus:ring-brand-500 cursor-pointer ${
                     selectedReportKanwil !== "Semua"
-                      ? "border-emerald-400 bg-emerald-50 text-emerald-900 ring-1 ring-emerald-300/50"
+                      ? "border-sky-400 bg-sky-50 text-sky-900 ring-1 ring-sky-300/50"
                       : "border-slate-200 text-slate-700"
                   }`}
                 >
@@ -383,8 +383,8 @@ export const AdminReportsTab: React.FC<AdminReportsTabProps> = ({
                   onClick={() => handleReportPreset("cycle13")}
                   className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-all shrink-0 whitespace-nowrap cursor-pointer ${
                     reportActivePreset === "cycle13"
-                      ? "bg-emerald-700 text-white shadow-xs ring-2 ring-emerald-400/30"
-                      : "bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200"
+                      ? "bg-sky-700 text-white shadow-xs ring-2 ring-sky-400/30"
+                      : "bg-sky-50 hover:bg-sky-100 text-sky-800 border border-sky-200"
                   }`}
                 >
                   <span>13 Lalu - 12 Ini</span>
@@ -450,12 +450,12 @@ export const AdminReportsTab: React.FC<AdminReportsTabProps> = ({
                     }}
                     className={`flex items-center gap-1.5 px-3 py-1.5 rounded-xl border text-xs font-bold transition-all cursor-pointer ${
                       reportDateFilter
-                        ? "bg-emerald-50 border-emerald-300 text-emerald-800 ring-1 ring-emerald-400/30"
+                        ? "bg-sky-50 border-sky-300 text-sky-800 ring-1 ring-sky-400/30"
                         : "bg-white hover:bg-slate-50 border-slate-200 text-slate-700"
                     }`}
                   >
                     <Calendar
-                      className={`w-3.5 h-3.5 ${reportDateFilter ? "text-emerald-700" : "text-slate-400"}`}
+                      className={`w-3.5 h-3.5 ${reportDateFilter ? "text-sky-700" : "text-slate-400"}`}
                     />
                     <span>
                       {reportDateFilter
@@ -470,7 +470,7 @@ export const AdminReportsTab: React.FC<AdminReportsTabProps> = ({
                           setReportDateFilter("");
                           setReportActivePreset("all");
                         }}
-                        className="ml-1 p-0.5 hover:bg-emerald-200/60 rounded-full text-emerald-800"
+                        className="ml-1 p-0.5 hover:bg-sky-200/60 rounded-full text-sky-800"
                       >
                         <X className="w-3 h-3" />
                       </span>
@@ -504,7 +504,7 @@ export const AdminReportsTab: React.FC<AdminReportsTabProps> = ({
                       onClick={() => setSelectedReportCategory(cat.name)}
                       className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-all shrink-0 whitespace-nowrap active:scale-95 cursor-pointer ${
                         isSelected
-                          ? "bg-pegadaian-700 text-white shadow-xs ring-2 ring-emerald-400/30"
+                          ? "bg-brand-700 text-white shadow-xs ring-2 ring-sky-400/30"
                           : "bg-white hover:bg-slate-100 text-slate-700 border border-slate-200"
                       }`}
                     >
@@ -528,7 +528,7 @@ export const AdminReportsTab: React.FC<AdminReportsTabProps> = ({
             <div className="overflow-x-auto">
               <table className="w-full text-left text-xs align-middle border-collapse">
                 <thead>
-                  <tr className="bg-gradient-to-r from-slate-900 via-pegadaian-900 to-slate-900 text-white uppercase text-[11px] font-extrabold tracking-wider border-b-2 border-emerald-500/50">
+                  <tr className="bg-gradient-to-r from-slate-900 via-brand-900 to-slate-900 text-white uppercase text-[11px] font-extrabold tracking-wider border-b-2 border-sky-500/50">
                     <th className="py-3.5 px-3 w-12 text-center border-r border-slate-700/60">
                       No
                     </th>
@@ -605,7 +605,7 @@ export const AdminReportsTab: React.FC<AdminReportsTabProps> = ({
                         colSpan={selectedReportCategory === "Semua" ? 14 : 13}
                         className="py-16 text-center text-slate-500"
                       >
-                        <RefreshCw className="w-7 h-7 animate-spin text-pegadaian-600 mx-auto mb-2" />
+                        <RefreshCw className="w-7 h-7 animate-spin text-brand-600 mx-auto mb-2" />
                         <p className="font-bold text-xs">
                           Memuat data seluruh laporan IT...
                         </p>
@@ -643,7 +643,7 @@ export const AdminReportsTab: React.FC<AdminReportsTabProps> = ({
                         <tr
                           key={item.id || index}
                           onClick={() => setViewingReport(item)}
-                          className={`transition-colors cursor-pointer hover:bg-emerald-50/40 ${
+                          className={`transition-colors cursor-pointer hover:bg-sky-50/40 ${
                             isEven ? "bg-slate-50/40" : "bg-white"
                           }`}
                         >
@@ -667,7 +667,7 @@ export const AdminReportsTab: React.FC<AdminReportsTabProps> = ({
                           </td>
                           {selectedReportCategory === "Semua" && (
                             <td className="py-3.5 px-3 text-center border-r border-slate-100 whitespace-nowrap">
-                              <span className="inline-flex items-center px-2 py-0.5 rounded-md text-[11px] font-bold bg-emerald-50 text-emerald-800 border border-emerald-200">
+                              <span className="inline-flex items-center px-2 py-0.5 rounded-md text-[11px] font-bold bg-sky-50 text-sky-800 border border-sky-200">
                                 {item.category}
                               </span>
                             </td>
@@ -710,7 +710,7 @@ export const AdminReportsTab: React.FC<AdminReportsTabProps> = ({
                           >
                             <button
                               onClick={() => setViewingReport(item)}
-                              className="p-1.5 rounded-lg text-slate-400 hover:text-pegadaian-700 hover:bg-pegadaian-50 transition-all cursor-pointer"
+                              className="p-1.5 rounded-lg text-slate-400 hover:text-brand-700 hover:bg-brand-50 transition-all cursor-pointer"
                               title="Lihat Detail Lengkap"
                             >
                               <Eye className="w-3.5 h-3.5" />
@@ -730,7 +730,7 @@ export const AdminReportsTab: React.FC<AdminReportsTabProps> = ({
                 <div>
                   Menampilkan <strong>{startReportIndex + 1}</strong>-
                   <strong>{endReportIndex}</strong> dari{" "}
-                  <strong className="text-pegadaian-800">
+                  <strong className="text-brand-800">
                     {totalReportItems}
                   </strong>{" "}
                   Data Laporan

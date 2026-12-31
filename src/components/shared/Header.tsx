@@ -44,27 +44,23 @@ export const Header: React.FC<HeaderProps> = ({ onOpenAuthModal, onOpenAdminPane
   });
 
   return (
-    <header className="sticky top-0 z-30 shadow-md bg-pegadaian-800 border-b-2 border-emerald-500/40">
-      <div className="bg-gradient-to-r from-pegadaian-800 via-pegadaian-700 to-pegadaian-800 text-white px-3 sm:px-6 md:px-8 py-2.5 sm:py-3 flex items-center justify-between gap-2 sm:gap-4">
+    <header className="sticky top-0 z-30 shadow-md bg-brand-800 border-b-2 border-sky-400/30">
+      <div className="bg-gradient-to-r from-brand-800 via-brand-700 to-brand-800 text-white px-3 sm:px-6 md:px-8 py-2.5 sm:py-3 flex items-center justify-between gap-2 sm:gap-4">
         {/* Left Branding */}
         <div className="flex items-center gap-2 sm:gap-3.5 min-w-0">
-          <div className="bg-white px-2 py-1 sm:px-3 sm:py-1.5 rounded-xl shadow-xs flex items-center justify-center border border-emerald-100 shrink-0">
-            <img 
-              src="/logo-pegadaian2.png" 
-              alt="Pegadaian" 
-              className="h-6 sm:h-8 md:h-9 w-auto object-contain"
-            />
+          <div className="w-9 h-9 sm:w-10 sm:h-10 bg-white rounded-xl shadow-xs flex items-center justify-center border border-sky-100 shrink-0">
+            <Database className="w-5 h-5 sm:w-6 sm:h-6 text-brand-700" />
           </div>
           <div className="min-w-0">
             <div className="flex items-center gap-1.5 sm:gap-2">
               <h1 className="text-xs sm:text-base md:text-xl font-extrabold tracking-tight text-white leading-tight truncate">
-                Desktop Support Pegadaian
+                Desktop Support
               </h1>
-              <span className="text-[9px] sm:text-[10px] uppercase font-bold tracking-wider px-1.5 sm:px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-400/30 hidden md:inline-block">
-                Kanwil Support
+              <span className="text-[9px] sm:text-[10px] uppercase font-bold tracking-wider px-1.5 sm:px-2 py-0.5 rounded-full bg-sky-400/20 text-sky-200 border border-sky-300/30 hidden md:inline-block">
+                IT Support
               </span>
             </div>
-            <p className="text-[10px] sm:text-xs text-emerald-100/90 font-medium hidden sm:block truncate">
+            <p className="text-[10px] sm:text-xs text-sky-100/90 font-medium hidden sm:block truncate">
               Sistem Pelaporan Troubleshoot & Pekerjaan Harian IT
             </p>
           </div>
@@ -74,7 +70,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenAuthModal, onOpenAdminPane
         <div className="flex items-center gap-1.5 sm:gap-2.5 text-xs shrink-0">
           {/* Live Date Badge (Desktop only) */}
           <div className="hidden xl:flex items-center gap-2 bg-white/10 backdrop-blur-md px-3 py-1.5 rounded-lg border border-white/15 text-white shadow-xs font-medium">
-            <Clock className="w-3.5 h-3.5 text-emerald-300" />
+            <Clock className="w-3.5 h-3.5 text-sky-300" />
             <span>{currentDate}</span>
           </div>
 
@@ -94,7 +90,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenAuthModal, onOpenAdminPane
           {userProfile ? (
             <div className="flex items-center gap-1 sm:gap-2 bg-white/10 backdrop-blur-md p-1 sm:pl-2.5 rounded-xl border border-white/20 text-white shadow-xs">
               <div className="flex items-center gap-1.5 sm:gap-2">
-                <div className="w-6 h-6 sm:w-7 sm:h-7 rounded-lg bg-emerald-500 text-white font-extrabold flex items-center justify-center text-[10px] sm:text-xs shadow-inner shrink-0">
+                <div className="w-6 h-6 sm:w-7 sm:h-7 rounded-lg bg-sky-500 text-white font-extrabold flex items-center justify-center text-[10px] sm:text-xs shadow-inner shrink-0">
                   {userProfile.displayName.charAt(0).toUpperCase()}
                 </div>
                 <div className="text-left hidden lg:block">
@@ -108,7 +104,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenAuthModal, onOpenAdminPane
                       </span>
                     )}
                   </div>
-                  <p className="text-[10px] text-emerald-300 font-medium leading-tight max-w-[100px] truncate">
+                  <p className="text-[10px] text-sky-300 font-medium leading-tight max-w-[100px] truncate">
                     {userProfile.unitKerja}
                   </p>
                 </div>
@@ -127,7 +123,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenAuthModal, onOpenAdminPane
             <div className="flex items-center gap-1">
               <button
                 onClick={() => onOpenAuthModal && onOpenAuthModal('login')}
-                className="flex items-center gap-1 px-2.5 py-1.5 bg-emerald-600 hover:bg-emerald-500 text-white font-bold rounded-lg shadow-xs border border-emerald-400/30 transition-all text-xs active:scale-95"
+                className="flex items-center gap-1 px-2.5 py-1.5 bg-sky-600 hover:bg-sky-500 text-white font-bold rounded-lg shadow-xs border border-sky-400/30 transition-all text-xs active:scale-95"
               >
                 <LogIn className="w-3.5 h-3.5" />
                 <span>Masuk</span>
@@ -136,7 +132,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenAuthModal, onOpenAdminPane
                 onClick={() => onOpenAuthModal && onOpenAuthModal('register')}
                 className="flex items-center gap-1 px-2.5 py-1.5 bg-white/10 hover:bg-white/20 text-white font-bold rounded-lg border border-white/20 transition-all text-xs active:scale-95 sm:flex"
               >
-                <User className="w-3.5 h-3.5 text-emerald-300" />
+                <User className="w-3.5 h-3.5 text-sky-300" />
                 <span>Daftar</span>
               </button>
             </div>

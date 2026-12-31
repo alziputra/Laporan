@@ -79,7 +79,7 @@ export const AdminUsersTab: React.FC<AdminUsersTabProps> = ({
                   Akun terdaftar
                 </p>
               </div>
-              <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-xl sm:rounded-2xl bg-emerald-50 text-pegadaian-700 flex items-center justify-center border border-emerald-100 shrink-0 ml-1.5">
+              <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-xl sm:rounded-2xl bg-sky-50 text-brand-700 flex items-center justify-center border border-sky-100 shrink-0 ml-1.5">
                 <Users className="w-5 h-5 sm:w-6 sm:h-6" />
               </div>
             </div>
@@ -89,14 +89,14 @@ export const AdminUsersTab: React.FC<AdminUsersTabProps> = ({
                 <p className="text-[10px] sm:text-xs font-bold text-slate-400 uppercase tracking-wider truncate">
                   Administrator
                 </p>
-                <h3 className="text-xl sm:text-2xl font-black text-emerald-700 mt-0.5 sm:mt-1">
+                <h3 className="text-xl sm:text-2xl font-black text-sky-700 mt-0.5 sm:mt-1">
                   {userStats.adminCount}
                 </h3>
                 <p className="text-[10px] sm:text-[11px] text-slate-500 font-medium mt-0.5 truncate">
                   Akses penuh
                 </p>
               </div>
-              <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-xl sm:rounded-2xl bg-emerald-500/10 text-emerald-600 flex items-center justify-center border border-emerald-200/50 shrink-0 ml-1.5">
+              <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-xl sm:rounded-2xl bg-sky-500/10 text-sky-600 flex items-center justify-center border border-sky-200/50 shrink-0 ml-1.5">
                 <Shield className="w-5 h-5 sm:w-6 sm:h-6" />
               </div>
             </div>
@@ -147,7 +147,7 @@ export const AdminUsersTab: React.FC<AdminUsersTabProps> = ({
                   value={searchUserQuery}
                   onChange={(e) => onSearchUserQueryChange(e.target.value)}
                   placeholder="Cari nama, email, NIK, unit..."
-                  className="w-full pl-9 pr-3.5 py-2 bg-white border border-slate-200 rounded-xl text-xs text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-pegadaian-500 transition-all font-medium"
+                  className="w-full pl-9 pr-3.5 py-2 bg-white border border-slate-200 rounded-xl text-xs text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-brand-500 transition-all font-medium"
                 />
               </div>
 
@@ -157,7 +157,7 @@ export const AdminUsersTab: React.FC<AdminUsersTabProps> = ({
                   <select
                     value={selectedUserKanwil}
                     onChange={(e) => onSelectedUserKanwilChange(e.target.value)}
-                    className="w-full sm:w-auto bg-white border border-slate-200 rounded-xl px-3 py-2 text-xs font-semibold text-slate-700 focus:outline-none focus:ring-2 focus:ring-pegadaian-500 cursor-pointer"
+                    className="w-full sm:w-auto bg-white border border-slate-200 rounded-xl px-3 py-2 text-xs font-semibold text-slate-700 focus:outline-none focus:ring-2 focus:ring-brand-500 cursor-pointer"
                   >
                     <option value="Semua">Semua Kanwil</option>
                     <option value="Kantor Pusat">Kantor Pusat</option>
@@ -177,7 +177,7 @@ export const AdminUsersTab: React.FC<AdminUsersTabProps> = ({
                   <select
                     value={selectedUserRole}
                     onChange={(e) => onSelectedUserRoleChange(e.target.value)}
-                    className="w-full sm:w-auto bg-white border border-slate-200 rounded-xl px-3 py-2 text-xs font-semibold text-slate-700 focus:outline-none focus:ring-2 focus:ring-pegadaian-500 cursor-pointer"
+                    className="w-full sm:w-auto bg-white border border-slate-200 rounded-xl px-3 py-2 text-xs font-semibold text-slate-700 focus:outline-none focus:ring-2 focus:ring-brand-500 cursor-pointer"
                   >
                     <option value="Semua">Semua Role</option>
                     {USER_ROLES.map((r) => (
@@ -194,7 +194,7 @@ export const AdminUsersTab: React.FC<AdminUsersTabProps> = ({
             <div className="overflow-x-auto">
               <table className="w-full text-left text-xs align-middle border-collapse">
                 <thead>
-                  <tr className="bg-slate-900 text-white uppercase text-[11px] font-extrabold tracking-wider border-b-2 border-emerald-500/50">
+                  <tr className="bg-slate-900 text-white uppercase text-[11px] font-extrabold tracking-wider border-b-2 border-sky-500/50">
                     <th className="py-3.5 px-3 w-12 text-center border-r border-slate-800">
                       No
                     </th>
@@ -226,7 +226,7 @@ export const AdminUsersTab: React.FC<AdminUsersTabProps> = ({
                         colSpan={7}
                         className="py-16 text-center text-slate-500"
                       >
-                        <RefreshCw className="w-7 h-7 animate-spin text-pegadaian-600 mx-auto mb-2" />
+                        <RefreshCw className="w-7 h-7 animate-spin text-brand-600 mx-auto mb-2" />
                         <p className="font-bold text-xs">
                           Memuat data pengguna...
                         </p>
@@ -266,7 +266,7 @@ export const AdminUsersTab: React.FC<AdminUsersTabProps> = ({
                           {/* User Avatar & Name */}
                           <td className="py-3.5 px-4">
                             <div className="flex items-center gap-3">
-                              <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-pegadaian-600 to-emerald-700 text-white font-extrabold flex items-center justify-center text-xs shadow-xs shrink-0">
+                              <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-brand-600 to-sky-700 text-white font-extrabold flex items-center justify-center text-xs shadow-xs shrink-0">
                                 {user.displayName
                                   ? user.displayName.charAt(0).toUpperCase()
                                   : "U"}
@@ -277,7 +277,7 @@ export const AdminUsersTab: React.FC<AdminUsersTabProps> = ({
                                     {user.displayName}
                                   </span>
                                   {isCurrent && (
-                                    <span className="px-1.5 py-0.2 text-[9px] font-extrabold bg-emerald-100 text-emerald-800 rounded-md border border-emerald-200">
+                                    <span className="px-1.5 py-0.2 text-[9px] font-extrabold bg-sky-100 text-sky-800 rounded-md border border-sky-200">
                                       Anda
                                     </span>
                                   )}
@@ -321,7 +321,7 @@ export const AdminUsersTab: React.FC<AdminUsersTabProps> = ({
                                 }
                                 className={`px-2.5 py-1 rounded-xl text-[11px] font-extrabold border cursor-pointer transition-all appearance-none pr-6 focus:outline-none ${
                                   isAdminRole
-                                    ? "bg-emerald-50 text-emerald-800 border-emerald-300 hover:bg-emerald-100"
+                                    ? "bg-sky-50 text-sky-800 border-sky-300 hover:bg-sky-100"
                                     : role === "Supervisor"
                                       ? "bg-purple-50 text-purple-800 border-purple-300 hover:bg-purple-100"
                                       : "bg-blue-50 text-blue-800 border-blue-300 hover:bg-blue-100"
@@ -353,10 +353,10 @@ export const AdminUsersTab: React.FC<AdminUsersTabProps> = ({
                                   onClick={() =>
                                     onDrillDownUserReports(user)
                                   }
-                                  className="p-1.5 rounded-lg text-emerald-700 bg-emerald-50 hover:bg-emerald-100 border border-emerald-300 hover:border-emerald-400 transition-all shadow-2xs flex items-center gap-1 cursor-pointer"
+                                  className="p-1.5 rounded-lg text-sky-700 bg-sky-50 hover:bg-sky-100 border border-sky-300 hover:border-sky-400 transition-all shadow-2xs flex items-center gap-1 cursor-pointer"
                                   title={`Buka & Filter Laporan ${user.displayName}`}
                                 >
-                                  <FileSpreadsheet className="w-3.5 h-3.5 text-emerald-700" />
+                                  <FileSpreadsheet className="w-3.5 h-3.5 text-sky-700" />
                                   <span className="text-[10px] font-black hidden xl:inline">
                                     Laporan
                                   </span>
@@ -368,7 +368,7 @@ export const AdminUsersTab: React.FC<AdminUsersTabProps> = ({
                                 onClick={() => {
                                   onEditUser(user);
                                 }}
-                                className="p-1.5 rounded-lg text-slate-500 hover:text-emerald-700 hover:bg-emerald-50 border border-slate-200 hover:border-emerald-200 transition-all cursor-pointer"
+                                className="p-1.5 rounded-lg text-slate-500 hover:text-sky-700 hover:bg-sky-50 border border-slate-200 hover:border-sky-200 transition-all cursor-pointer"
                                 title="Edit Data User"
                               >
                                 <Edit className="w-3.5 h-3.5" />
@@ -421,7 +421,7 @@ export const AdminUsersTab: React.FC<AdminUsersTabProps> = ({
                 pengguna
               </span>
               <span className="text-[11px] text-slate-400">
-                Pegadaian Helpdesk Management System
+                Helpdesk Management System
               </span>
             </div>
           </div>

@@ -1131,8 +1131,8 @@ export const AdminUserManagement: React.FC<AdminUserManagementProps> = ({
 
     if (totalM <= 5) {
       return (
-        <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-mono font-bold bg-emerald-50 text-emerald-700 border border-emerald-200">
-          <Zap className="w-3 h-3 text-emerald-500" />
+        <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-mono font-bold bg-sky-50 text-sky-700 border border-sky-200">
+          <Zap className="w-3 h-3 text-sky-500" />
           <span>{slaStr}</span>
         </span>
       );
@@ -1236,10 +1236,10 @@ export const AdminUserManagement: React.FC<AdminUserManagementProps> = ({
   return (
     <div className="space-y-5 animate-in fade-in duration-300">
       {/* 1. Top Executive Banner & Navigation */}
-      <div className="bg-gradient-to-r from-pegadaian-800 via-pegadaian-700 to-pegadaian-800 text-white rounded-3xl p-5 sm:p-6 shadow-xl border border-emerald-500/30 flex flex-col gap-5">
+      <div className="bg-gradient-to-r from-brand-800 via-brand-700 to-brand-800 text-white rounded-3xl p-5 sm:p-6 shadow-xl border border-sky-500/30 flex flex-col gap-5">
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
           <div className="flex items-start md:items-center gap-3.5">
-            <div className="p-2.5 rounded-2xl bg-white/10 text-emerald-300 border border-white/15 shadow-xs flex items-center justify-center shrink-0">
+            <div className="p-2.5 rounded-2xl bg-white/10 text-sky-300 border border-white/15 shadow-xs flex items-center justify-center shrink-0">
               <Shield className="w-5 h-5" />
             </div>
             <div className="min-w-0">
@@ -1247,12 +1247,12 @@ export const AdminUserManagement: React.FC<AdminUserManagementProps> = ({
                 <h2 className="text-lg sm:text-2xl font-black tracking-tight">
                   Panel Administrasi & Monitoring IT
                 </h2>
-                <span className="px-2.5 py-0.5 rounded-full text-[10px] font-extrabold bg-emerald-500/20 text-emerald-300 border border-emerald-400/30 flex items-center gap-1 shrink-0">
+                <span className="px-2.5 py-0.5 rounded-full text-[10px] font-extrabold bg-sky-500/20 text-sky-300 border border-sky-400/30 flex items-center gap-1 shrink-0">
                   <ShieldCheck className="w-3 h-3" />
                   Pusat Kontrol Nasional
                 </span>
               </div>
-              <p className="text-xs text-emerald-100/90 font-medium mt-1">
+              <p className="text-xs text-sky-100/90 font-medium mt-1">
                 Kelola hak akses personil, monitoring seluruh laporan Manage Service se-Indonesia, dan evaluasi kepatuhan SLA.
               </p>
             </div>
@@ -1277,18 +1277,18 @@ export const AdminUserManagement: React.FC<AdminUserManagementProps> = ({
                   setEditingUser(null);
                   setIsUserModalOpen(true);
                 }}
-                className="flex items-center gap-1.5 px-4 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-pegadaian-950 font-black text-xs shadow-md transition-all active:scale-95 cursor-pointer"
+                className="flex items-center gap-1.5 px-4 py-2 rounded-xl bg-sky-500 hover:bg-sky-400 text-brand-950 font-black text-xs shadow-md transition-all active:scale-95 cursor-pointer"
               >
-                <UserPlus className="w-4 h-4 text-pegadaian-950" />
+                <UserPlus className="w-4 h-4 text-brand-950" />
                 <span>Tambah User</span>
               </button>
             ) : (
               <button
                 onClick={() => setIsExportModalOpen(true)}
                 disabled={allReports.length === 0}
-                className="flex items-center gap-1.5 px-4 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-pegadaian-950 font-black text-xs shadow-md transition-all active:scale-95 disabled:opacity-50 cursor-pointer"
+                className="flex items-center gap-1.5 px-4 py-2 rounded-xl bg-sky-500 hover:bg-sky-400 text-brand-950 font-black text-xs shadow-md transition-all active:scale-95 disabled:opacity-50 cursor-pointer"
               >
-                <Download className="w-4 h-4 text-pegadaian-950" />
+                <Download className="w-4 h-4 text-brand-950" />
                 <span>Export Laporan Excel</span>
               </button>
             )}
@@ -1302,11 +1302,11 @@ export const AdminUserManagement: React.FC<AdminUserManagementProps> = ({
             onClick={() => setActiveTab("analytics")}
             className={`flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-extrabold transition-all shrink-0 active:scale-95 cursor-pointer ${
               activeTab === "analytics"
-                ? "bg-white text-pegadaian-900 shadow-md ring-2 ring-emerald-400/30"
-                : "text-emerald-100 hover:bg-white/10 hover:text-white"
+                ? "bg-white text-brand-900 shadow-md ring-2 ring-sky-400/30"
+                : "text-sky-100 hover:bg-white/10 hover:text-white"
             }`}
           >
-            <BarChart3 className="w-4 h-4 text-emerald-600" />
+            <BarChart3 className="w-4 h-4 text-sky-600" />
             <span>Dashboard</span>
           </button>
           <button
@@ -1314,13 +1314,13 @@ export const AdminUserManagement: React.FC<AdminUserManagementProps> = ({
             onClick={() => setActiveTab("reports")}
             className={`flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-extrabold transition-all shrink-0 active:scale-95 cursor-pointer ${
               activeTab === "reports"
-                ? "bg-white text-pegadaian-900 shadow-md ring-2 ring-emerald-400/30"
-                : "text-emerald-100 hover:bg-white/10 hover:text-white"
+                ? "bg-white text-brand-900 shadow-md ring-2 ring-sky-400/30"
+                : "text-sky-100 hover:bg-white/10 hover:text-white"
             }`}
           >
-            <FileSpreadsheet className="w-4 h-4 text-emerald-600" />
+            <FileSpreadsheet className="w-4 h-4 text-sky-600" />
             <span>Monitoring Seluruh Laporan</span>
-            <span className="px-2 py-0.2 rounded-full text-[10px] font-black bg-emerald-100 text-emerald-800">
+            <span className="px-2 py-0.2 rounded-full text-[10px] font-black bg-sky-100 text-sky-800">
               {allReports.length}
             </span>
           </button>
@@ -1329,13 +1329,13 @@ export const AdminUserManagement: React.FC<AdminUserManagementProps> = ({
             onClick={() => setActiveTab("users")}
             className={`flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-extrabold transition-all shrink-0 active:scale-95 cursor-pointer ${
               activeTab === "users"
-                ? "bg-white text-pegadaian-900 shadow-md ring-2 ring-emerald-400/30"
-                : "text-emerald-100 hover:bg-white/10 hover:text-white"
+                ? "bg-white text-brand-900 shadow-md ring-2 ring-sky-400/30"
+                : "text-sky-100 hover:bg-white/10 hover:text-white"
             }`}
           >
-            <Users className="w-4 h-4 text-emerald-600" />
+            <Users className="w-4 h-4 text-sky-600" />
             <span>Manajemen Pengguna</span>
-            <span className="px-2 py-0.2 rounded-full text-[10px] font-black bg-emerald-100 text-emerald-800">
+            <span className="px-2 py-0.2 rounded-full text-[10px] font-black bg-sky-100 text-sky-800">
               {users.length}
             </span>
           </button>

@@ -144,10 +144,10 @@ export const exportToExcel = (
 
   const kanwilHeader = kanwilName && kanwilName !== 'Semua' ? kanwilName : 'Kantor Wilayah';
 
-  // Helper to build worksheet array matching exact Pegadaian report format (12 columns A to L)
+  // Helper to build worksheet array for the report format (12 columns A to L)
   const buildSheetData = (catReports: DailyReport[], categoryName: string) => {
     const titleRow1 = [
-      `Daftar supporting ${categoryName} di kantor wilayah pada Departemen IT Operation di PT. Pegadaian`
+      `Daftar Pekerjaan ${categoryName} pada Departemen IT Operation`
     ];
     const titleRow2 = [
       `Manage Service Support ${kanwilHeader} Periode ( ${periodLabel} )`
@@ -233,7 +233,7 @@ export const exportToExcel = (
       right: { style: 'thin', color: { rgb: '000000' } }
     };
 
-    const titleText = `Daftar supporting ${categoryName} di kantor wilayah pada Departemen IT Operation di PT. Pegadaian`;
+    const titleText = `Daftar Pekerjaan ${categoryName} pada Departemen IT Operation`;
     const subtitleText = `Manage Service Support Kantor Wilayah Periode ( ${periodLabel} )`;
 
     // Row 1: Title (Cyan Background #00FFFF, centered, bold, 11pt, thin border across A1:L1)

@@ -127,23 +127,23 @@ export const AdminUserModal: React.FC<AdminUserModalProps> = ({
     <div className="fixed inset-0 z-50 overflow-y-auto bg-slate-900/65 backdrop-blur-sm flex items-center justify-center p-3 sm:p-4">
       <div className="relative w-full max-w-lg bg-white rounded-3xl shadow-2xl overflow-hidden border border-slate-100 animate-in fade-in zoom-in duration-200 flex flex-col max-h-[86vh] sm:max-h-[90vh] my-auto">
         {/* Header */}
-        <div className="bg-gradient-to-r from-pegadaian-800 via-pegadaian-700 to-pegadaian-800 px-5 sm:px-6 py-4 text-white flex items-center justify-between shrink-0">
+        <div className="bg-gradient-to-r from-brand-800 via-brand-700 to-brand-800 px-5 sm:px-6 py-4 text-white flex items-center justify-between shrink-0">
           <div className="flex items-center gap-3">
             <div className="p-2 bg-white/10 rounded-xl border border-white/20">
-              <Shield className="w-5 h-5 text-emerald-300" />
+              <Shield className="w-5 h-5 text-sky-300" />
             </div>
             <div>
               <h3 className="text-sm sm:text-base font-extrabold tracking-tight">
                 {isEditing ? 'Edit Akun Pengguna' : 'Tambah Pengguna Baru'}
               </h3>
-              <p className="text-xs text-emerald-200">
+              <p className="text-xs text-sky-200">
                 {isEditing ? 'Perbarui data profil & hak akses user' : 'Daftarkan personel Desktop Support / Admin'}
               </p>
             </div>
           </div>
           <button
             onClick={onClose}
-            className="p-1.5 rounded-full text-emerald-100 hover:text-white hover:bg-white/20 transition-all"
+            className="p-1.5 rounded-full text-sky-100 hover:text-white hover:bg-white/20 transition-all"
           >
             <X className="w-5 h-5" />
           </button>
@@ -172,7 +172,7 @@ export const AdminUserModal: React.FC<AdminUserModalProps> = ({
                 value={displayName}
                 onChange={(e) => handleNameChange(e.target.value)}
                 placeholder="Contoh: Budi Santoso"
-                className="w-full pl-10 pr-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-pegadaian-500 focus:bg-white transition-all"
+                className="w-full pl-10 pr-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:bg-white transition-all"
               />
             </div>
           </div>
@@ -190,8 +190,8 @@ export const AdminUserModal: React.FC<AdminUserModalProps> = ({
                   required
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
-                  placeholder="budi@pegadaian.co.id"
-                  className="w-full pl-10 pr-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-pegadaian-500 focus:bg-white transition-all"
+                  placeholder="budi@example.com"
+                  className="w-full pl-10 pr-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:bg-white transition-all"
                 />
               </div>
             </div>
@@ -205,7 +205,7 @@ export const AdminUserModal: React.FC<AdminUserModalProps> = ({
                 value={nik}
                 onChange={(e) => setNik(e.target.value)}
                 placeholder="Contoh: P12345"
-                className="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-pegadaian-500 focus:bg-white transition-all"
+                className="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:bg-white transition-all"
               />
             </div>
           </div>
@@ -214,7 +214,7 @@ export const AdminUserModal: React.FC<AdminUserModalProps> = ({
           <div>
             <div className="flex items-center justify-between mb-1.5">
               <label className="block text-xs font-bold text-slate-700">
-                Kantor Wilayah (Kanwil) {role !== 'Admin' ? <span className="text-red-500">*</span> : <span className="text-[10px] font-normal text-emerald-600 font-semibold">(Opsional untuk Admin)</span>}
+                Kantor Wilayah (Kanwil) {role !== 'Admin' ? <span className="text-red-500">*</span> : <span className="text-[10px] font-normal text-sky-600 font-semibold">(Opsional untuk Admin)</span>}
               </label>
               <div className="flex items-center gap-2">
                 {kanwil && (
@@ -230,7 +230,7 @@ export const AdminUserModal: React.FC<AdminUserModalProps> = ({
                   <button
                     type="button"
                     onClick={() => setKanwil('Kantor Pusat')}
-                    className="text-[10px] text-pegadaian-600 hover:text-pegadaian-700 font-semibold transition-colors"
+                    className="text-[10px] text-brand-600 hover:text-brand-700 font-semibold transition-colors"
                   >
                     Set Kantor Pusat
                   </button>
@@ -242,7 +242,7 @@ export const AdminUserModal: React.FC<AdminUserModalProps> = ({
               <select
                 value={kanwil}
                 onChange={(e) => handleKanwilChange(e.target.value)}
-                className="w-full pl-10 pr-8 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-pegadaian-500 focus:bg-white transition-all appearance-none cursor-pointer"
+                className="w-full pl-10 pr-8 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:bg-white transition-all appearance-none cursor-pointer"
               >
                 <option value="">- Dikosongkan / Tanpa Kanwil -</option>
                 <option value="Kantor Pusat">Kantor Pusat</option>
@@ -275,7 +275,7 @@ export const AdminUserModal: React.FC<AdminUserModalProps> = ({
                   <button
                     type="button"
                     onClick={() => setUnitKerja('Kantor Pusat')}
-                    className="text-[10px] text-pegadaian-600 hover:text-pegadaian-700 font-semibold transition-colors"
+                    className="text-[10px] text-brand-600 hover:text-brand-700 font-semibold transition-colors"
                   >
                     Set Kantor Pusat
                   </button>
@@ -287,7 +287,7 @@ export const AdminUserModal: React.FC<AdminUserModalProps> = ({
               value={unitKerja}
               onChange={(e) => setUnitKerja(e.target.value)}
               placeholder={role === 'Admin' ? 'Contoh: Kantor Pusat, Divisi TI, atau biarkan kosong' : 'Contoh: Kanwil VIII - Support Helpdesk'}
-              className="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-pegadaian-500 focus:bg-white transition-all"
+              className="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:bg-white transition-all"
             />
             {role === 'Admin' && (
               <p className="text-[10px] text-slate-500 mt-1">
@@ -311,7 +311,7 @@ export const AdminUserModal: React.FC<AdminUserModalProps> = ({
                     onClick={() => handleRoleSelect(r)}
                     className={`py-2.5 px-3 rounded-xl border text-xs font-bold transition-all flex flex-col items-center gap-1 text-center ${
                       isSelected
-                        ? 'bg-pegadaian-50 border-pegadaian-600 text-pegadaian-800 shadow-sm ring-1 ring-pegadaian-600'
+                        ? 'bg-brand-50 border-brand-600 text-brand-800 shadow-sm ring-1 ring-brand-600'
                         : 'bg-white border-slate-200 text-slate-600 hover:bg-slate-50'
                     }`}
                   >
@@ -337,7 +337,7 @@ export const AdminUserModal: React.FC<AdminUserModalProps> = ({
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
                 placeholder={isEditing ? 'Masukkan sandi baru jika ingin reset' : 'Minimal 6 karakter'}
-                className="w-full pl-10 pr-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-pegadaian-500 focus:bg-white transition-all"
+                className="w-full pl-10 pr-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:bg-white transition-all"
               />
             </div>
           </div>
@@ -355,7 +355,7 @@ export const AdminUserModal: React.FC<AdminUserModalProps> = ({
             <button
               type="submit"
               disabled={loading}
-              className="flex items-center gap-2 px-5 py-2.5 rounded-xl bg-pegadaian-600 hover:bg-pegadaian-700 active:scale-95 text-white text-xs font-bold shadow-md transition-all disabled:opacity-50"
+              className="flex items-center gap-2 px-5 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 active:scale-95 text-white text-xs font-bold shadow-md transition-all disabled:opacity-50"
             >
               {loading ? (
                 <>

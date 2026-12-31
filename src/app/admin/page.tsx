@@ -41,7 +41,7 @@ export default function AdminPage() {
   if (loading || !userProfile || !isAdmin) {
     return (
       <div className="min-h-screen flex flex-col items-center justify-center bg-slate-50">
-        <Loader2 className="w-8 h-8 animate-spin text-pegadaian-600 mb-2" />
+        <Loader2 className="w-8 h-8 animate-spin text-brand-600 mb-2" />
         <p className="text-xs font-bold text-slate-500">Memverifikasi hak akses...</p>
       </div>
     );
@@ -53,7 +53,7 @@ export default function AdminPage() {
       {toastMessage && (
         <div
           className={`fixed top-4 right-4 z-50 px-4 py-3 rounded-2xl shadow-xl flex items-center gap-2 text-xs font-bold text-white animate-in slide-in-from-top duration-200 ${
-            toastMessage.type === 'error' ? 'bg-red-600' : 'bg-pegadaian-700 border border-emerald-400'
+            toastMessage.type === 'error' ? 'bg-red-600' : 'bg-brand-700 border border-sky-400'
           }`}
         >
           {toastMessage.type === 'error' ? (
